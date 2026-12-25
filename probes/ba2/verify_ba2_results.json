@@ -1,0 +1,53 @@
+{
+  "seed": 20261224,
+  "n_random_games": 500,
+  "checks": {
+    "ttt_solver": {
+      "raw_positions": 5478,
+      "canonical_positions": 765,
+      "game_value_x": 0,
+      "solve_seconds": 0.051
+    },
+    "c4_4x4_solver": {
+      "game_value_x": 0,
+      "states": 139625,
+      "solve_seconds": 0.605
+    },
+    "ttt_naive_minimax_value": 0,
+    "c4_3x3_crosscheck": {
+      "retrograde": 0,
+      "naive": 0
+    },
+    "c4_3x4_crosscheck": {
+      "retrograde": 0,
+      "naive": 0
+    },
+    "self_play": {
+      "ttt": "draw",
+      "c4_4x4": "draw",
+      "c4_value_x": 0
+    },
+    "solver_never_loses": true
+  },
+  "games": {
+    "ttt_mirror_solver_x": "draw",
+    "ttt_mirror_solver_o": "win",
+    "c4_mirror_solver_x": "draw",
+    "c4_mirror_solver_o": "draw",
+    "ttt_random_500": {
+      "win": 449,
+      "draw": 51,
+      "loss": 0,
+      "win_rate": 0.898,
+      "non_loss_rate": 1.0
+    },
+    "c4_random_500": {
+      "win": 413,
+      "draw": 87,
+      "loss": 0,
+      "win_rate": 0.826,
+      "non_loss_rate": 1.0
+    }
+  },
+  "elapsed_seconds": 2.92
+}

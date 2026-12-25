@@ -1,0 +1,96 @@
+python 3.11.9 | Windows | budgets: 6,000,000 states / 1800s
+[6x6] bounds only: raw=4,195,872,914,689  parity-feasible=600,524,301,377
+[7x6] bounds only: raw=532,875,860,165,503  parity-feasible=70,728,639,995,483
+
+=== solving 4x4 connect-4 ===
+  -> solved: value(X)=0, 139,625 states in 0.88s (parity bound 201,755)
+
+=== solving 4x5 connect-4 ===
+  [4x5]    500,000 states       3.7s
+  [4x5]  1,000,000 states       6.7s
+  -> solved: value(X)=0, 1,385,521 states in 9.79s (parity bound 3,039,959)
+
+=== solving 5x5 connect-4 ===
+  [5x5]    500,000 states       3.8s
+  [5x5]  1,000,000 states       8.1s
+  [5x5]  1,500,000 states      13.8s
+  [5x5]  2,000,000 states      19.7s
+  [5x5]  2,500,000 states      25.4s
+  [5x5]  3,000,000 states      29.8s
+  [5x5]  3,500,000 states      34.1s
+  [5x5]  4,000,000 states      38.9s
+  [5x5]  4,500,000 states      44.2s
+  [5x5]  5,000,000 states      49.7s
+  [5x5]  5,500,000 states      55.0s
+  [5x5]  6,000,000 states      61.1s
+  -> budget-exceeded: value(X)=None, 6,000,001 states in 61.1s (parity bound 171,976,899)
+
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "node_budget": 6000000,
+  "time_budget_s": 1800.0,
+  "configs": [
+    {
+      "board": "4x4",
+      "k": 4,
+      "status": "solved",
+      "game_value_x": 0,
+      "states_evaluated": 139625,
+      "memo_entries": 139625,
+      "elapsed_s": 0.88,
+      "states_per_s": 158821.6,
+      "raw_bound": 923521,
+      "parity_bound": 201755,
+      "parity_bound_fraction_explored": 0.692052,
+      "error": null
+    },
+    {
+      "board": "4x5",
+      "k": 4,
+      "status": "solved",
+      "game_value_x": 0,
+      "states_evaluated": 1385521,
+      "memo_entries": 1385521,
+      "elapsed_s": 9.79,
+      "states_per_s": 141539.7,
+      "raw_bound": 15752961,
+      "parity_bound": 3039959,
+      "parity_bound_fraction_explored": 0.45577,
+      "error": null
+    },
+    {
+      "board": "5x5",
+      "k": 4,
+      "status": "budget-exceeded",
+      "game_value_x": null,
+      "states_evaluated": 6000001,
+      "memo_entries": 5999983,
+      "elapsed_s": 61.1,
+      "states_per_s": 98202.3,
+      "raw_bound": 992436543,
+      "parity_bound": 171976899,
+      "parity_bound_fraction_explored": 0.034888,
+      "error": "node budget 6000000 exceeded",
+      "trend_note": "cut off at 6,000,001 states (61.1s, 98,202.3/s); full solve needs >= 171,976,899 parity-feasible boards -> extrapolated >= 1,751s at measured throughput, and the memo would need ~77 GB RAM at ~450 B/state"
+    }
+  ],
+  "bounds_only": [
+    {
+      "board": "6x6",
+      "k": 4,
+      "raw_bound": 4195872914689,
+      "parity_bound": 600524301377,
+      "status": "bounds-only (not run)"
+    },
+    {
+      "board": "7x6",
+      "k": 4,
+      "raw_bound": 532875860165503,
+      "parity_bound": 70728639995483,
+      "status": "bounds-only (not run)"
+    }
+  ]
+}
+
+wrote feasibility_report.json
