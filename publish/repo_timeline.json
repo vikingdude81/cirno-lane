@@ -1,0 +1,410 @@
+[
+ {
+  "repo": "ai-math-studio",
+  "first": "2026-10-29",
+  "last": "2026-10-29",
+  "commits": "2"
+ },
+ {
+  "repo": "BitNet",
+  "first": "2024-10-17",
+  "last": "2025-06-03",
+  "commits": "76"
+ },
+ {
+  "repo": "bone-memory",
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "commits": "2"
+ },
+ {
+  "repo": "breadboard",
+  "first": "2023-06-08",
+  "last": "2026-06-16",
+  "commits": "8185"
+ },
+ {
+  "repo": "breadboard-sim",
+  "first": "2026-06-15",
+  "last": "2026-12-03",
+  "commits": "39"
+ },
+ {
+  "repo": "BreadboardSim",
+  "first": "2016-10-12",
+  "last": "2016-10-12",
+  "commits": "1"
+ },
+ {
+  "repo": "cell-research-emergence",
+  "first": "2025-12-30",
+  "last": "2026-04-16",
+  "commits": "14"
+ },
+ {
+  "repo": "CL4R1T4S",
+  "first": "2025-03-04",
+  "last": "2026-06-15",
+  "commits": "189"
+ },
+ {
+  "repo": "claude-scientific-skills",
+  "first": "2025-10-19",
+  "last": "2026-01-09",
+  "commits": "219"
+ },
+ {
+  "repo": "computational-metaphysics",
+  "first": "2026-12-08",
+  "last": "2026-12-12",
+  "commits": "69"
+ },
+ {
+  "repo": "crypto-ml-trading-system",
+  "first": "2025-10-24",
+  "last": "2025-12-08",
+  "commits": "83"
+ },
+ {
+  "repo": "cyber-fluid-dynamics",
+  "first": "2026-02-11",
+  "last": "2026-02-11",
+  "commits": "1"
+ },
+ {
+  "repo": "DeepInfer",
+  "first": "2026-10-20",
+  "last": "2026-10-20",
+  "commits": "1"
+ },
+ {
+  "repo": "desktop-tutorial",
+  "first": null,
+  "last": null,
+  "commits": null
+ },
+ {
+  "repo": "entropic_bridge",
+  "first": "2025-12-29",
+  "last": "2025-12-29",
+  "commits": "1"
+ },
+ {
+  "repo": "estate-vault",
+  "first": "2026-11-03",
+  "last": "2026-12-03",
+  "commits": "40"
+ },
+ {
+  "repo": "gcpu-space",
+  "first": "2026-12-22",
+  "last": "2026-12-24",
+  "commits": "35"
+ },
+ {
+  "repo": "gcpu-vault",
+  "first": "2026-12-22",
+  "last": "2026-12-22",
+  "commits": "1"
+ },
+ {
+  "repo": "geometric-governance-sim",
+  "first": "2026-02-11",
+  "last": "2026-02-11",
+  "commits": "1"
+ },
+ {
+  "repo": "gmickel-claude-marketplace",
+  "first": "2025-12-26",
+  "last": "2026-01-21",
+  "commits": "407"
+ },
+ {
+  "repo": "GRAPH-THEORY-TEST-v10-WORKS",
+  "first": "2026-04-17",
+  "last": "2026-04-17",
+  "commits": "1"
+ },
+ {
+  "repo": "hermes-agent",
+  "first": "2025-07-22",
+  "last": "2026-06-21",
+  "commits": "10898"
+ },
+ {
+  "repo": "hermes-studio",
+  "first": "2026-04-11",
+  "last": "2026-09-07",
+  "commits": "1429"
+ },
+ {
+  "repo": "horn-experiment",
+  "first": "2026-07-12",
+  "last": "2026-12-18",
+  "commits": "5"
+ },
+ {
+  "repo": "lantern-and-lemma",
+  "first": "2026-10-29",
+  "last": "2026-10-30",
+  "commits": "10"
+ },
+ {
+  "repo": "LlamaFactory",
+  "first": "2023-05-28",
+  "last": "2026-01-17",
+  "commits": "2932"
+ },
+ {
+  "repo": "LOCAL-AI-FAST",
+  "first": "2025-08-11",
+  "last": "2025-08-11",
+  "commits": "1"
+ },
+ {
+  "repo": "LOCAL_Ai",
+  "first": "2025-08-10",
+  "last": "2026-12-17",
+  "commits": "138"
+ },
+ {
+  "repo": "lpf_atlas",
+  "first": "2026-10-28",
+  "last": "2026-12-03",
+  "commits": "12"
+ },
+ {
+  "repo": "lpf_pipeline",
+  "first": "2026-03-28",
+  "last": "2026-12-24",
+  "commits": "343"
+ },
+ {
+  "repo": "lpf_warp",
+  "first": "2026-11-26",
+  "last": "2026-12-14",
+  "commits": "20"
+ },
+ {
+  "repo": "mcmc-consciousness-lab",
+  "first": "2026-04-26",
+  "last": "2026-04-26",
+  "commits": "1"
+ },
+ {
+  "repo": "memory-agent-demo",
+  "first": "2026-02-05",
+  "last": "2026-02-05",
+  "commits": "1"
+ },
+ {
+  "repo": "merch_pipeline",
+  "first": "2026-11-26",
+  "last": "2026-11-26",
+  "commits": "1"
+ },
+ {
+  "repo": "metric_lane",
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "commits": "1"
+ },
+ {
+  "repo": "motion-lgi",
+  "first": "2026-10-14",
+  "last": "2026-12-18",
+  "commits": "25"
+ },
+ {
+  "repo": "neuron-explorer",
+  "first": "2026-10-28",
+  "last": "2026-10-28",
+  "commits": "1"
+ },
+ {
+  "repo": "Node",
+  "first": null,
+  "last": null,
+  "commits": null
+ },
+ {
+  "repo": "oracle-engine",
+  "first": "2026-01-14",
+  "last": "2026-01-16",
+  "commits": "21"
+ },
+ {
+  "repo": "picoballoon-lab",
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "commits": "3"
+ },
+ {
+  "repo": "polymarket-bayesian-trader",
+  "first": "2026-02-15",
+  "last": "2026-02-15",
+  "commits": "1"
+ },
+ {
+  "repo": "qrng-diagnostic-lab",
+  "first": "2026-02-11",
+  "last": "2026-02-11",
+  "commits": "1"
+ },
+ {
+  "repo": "quantum-llama.cpp",
+  "first": "2023-03-10",
+  "last": "2026-01-06",
+  "commits": "6860"
+ },
+ {
+  "repo": "rea",
+  "first": "2026-04-14",
+  "last": "2026-10-12",
+  "commits": "2464"
+ },
+ {
+  "repo": "servicenow-cdp-bridge",
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "commits": "1"
+ },
+ {
+  "repo": "SLV",
+  "first": "2026-01-25",
+  "last": "2026-01-25",
+  "commits": "1"
+ },
+ {
+  "repo": "stochastic-scatter",
+  "first": "2026-02-11",
+  "last": "2026-02-11",
+  "commits": "1"
+ },
+ {
+  "repo": "Strata",
+  "first": "2026-09-24",
+  "last": "2026-12-15",
+  "commits": "11789"
+ },
+ {
+  "repo": "strata-setup",
+  "first": "2026-11-23",
+  "last": "2026-11-23",
+  "commits": "1"
+ },
+ {
+  "repo": "synapse-link",
+  "first": "2026-02-05",
+  "last": "2026-02-05",
+  "commits": "1"
+ },
+ {
+  "repo": "tumbleweed-drifter",
+  "first": "2026-02-04",
+  "last": "2026-10-30",
+  "commits": "10"
+ },
+ {
+  "repo": "unreal-engine-skills-for-claude-code-plugin",
+  "first": "2026-04-07",
+  "last": "2026-09-17",
+  "commits": "53"
+ },
+ {
+  "repo": "vikingdude81-RL-Trading-Agents",
+  "first": "2026-01-21",
+  "last": "2026-01-22",
+  "commits": "32"
+ },
+ {
+  "repo": "WHALE-ORDER-TRACKER-WORKS-gemini-improvements-v2",
+  "first": null,
+  "last": null,
+  "commits": null
+ },
+ {
+  "repo": "xiao-c6-lab",
+  "first": "2026-11-06",
+  "last": "2026-11-07",
+  "commits": "7"
+ },
+ {
+  "repo": "xiao-design-vault",
+  "first": "2026-11-07",
+  "last": "2026-11-22",
+  "commits": "6"
+ },
+ {
+  "repo": "xiao-qrng",
+  "first": "2026-06-13",
+  "last": "2026-11-06",
+  "commits": "3"
+ },
+ {
+  "repo": "research/blinded_qrng_study",
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "commits": "1"
+ },
+ {
+  "repo": "research/brainfuck-inside",
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "commits": "1"
+ },
+ {
+  "repo": "research/cirno-lane",
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "commits": "1"
+ },
+ {
+  "repo": "research/fourd",
+  "first": "2026-03-09",
+  "last": "2026-12-15",
+  "commits": "193"
+ },
+ {
+  "repo": "research/fp64_unlock",
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "commits": "11"
+ },
+ {
+  "repo": "research/octopus-si-os",
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "commits": "1"
+ },
+ {
+  "repo": "research/peirce-eg",
+  "first": "2026-12-22",
+  "last": "2026-12-23",
+  "commits": "22"
+ },
+ {
+  "repo": "research/protolang",
+  "first": "2026-12-16",
+  "last": "2026-12-22",
+  "commits": "15"
+ },
+ {
+  "repo": "research/qrng_sonifier",
+  "first": "2026-04-13",
+  "last": "2026-12-18",
+  "commits": "10"
+ },
+ {
+  "repo": "research/second-civil-war",
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "commits": "1"
+ },
+ {
+  "repo": "research/stolen-base-lab",
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "commits": "14"
+ }
+]

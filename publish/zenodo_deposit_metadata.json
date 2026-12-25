@@ -1,0 +1,18 @@
+{
+  "title": "Bearer Theory / Life Before Language: Consolidated Program Update and Experiment Ledger (Dec 2026)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [{"person_or_org": {"name": "Bone, Alex", "type": "personal"}}],
+  "publication_date": "2026-12-24",
+  "description": "Consolidated update of the Bearer Theory / Life Before Language research program. Builds on the two deposited preprints: Life Before Language (doi:10.5281/zenodo.22761208) and When Identity Is Load-Bearing (doi:10.5281/zenodo.22761149). This deposit freezes a complete, timestamped ledger of the program's pre-registered experiments and their run order across lanes (FourD D-arc identity program D1-D11, computational-metaphysics v1-v6.1, motion-lgi L5 flow-geometry + replication, protolang referential-game bearer lock-in, Peirce EG E1-E3, Gabriel's Horn / FTTF, LPF structural lanes, QRNG spine), together with repository, vault, and software-DOI inventory. Prepared ahead of external formalization of convergent claims (see cirno-lane audit of Zenodo 18109461). Machine-reproducible: git first-add dates per PREREG/RESULTS artifact; full dumps in the deposit.",
+  "keywords": ["bearer theory", "life before language", "identity", "pre-registration", "research ledger", "prior art"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.22761208", "relation_type": "is_version_of", "resource_type": "publication"},
+    {"identifier": "10.5281/zenodo.22761149", "relation_type": "is_version_of", "resource_type": "publication"}
+  ],
+  "files_note": "Upload: docs/MASTER_LEDGER_2026-12-24.md (as PDF or md), doc_timeline.json, repo_timeline.json, both paper PDFs optional (concept DOIs already exist).",
+  "status": "DRAFT — not yet submitted; requires Zenodo session + user greenlight"
+}
