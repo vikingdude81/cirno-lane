@@ -71,6 +71,23 @@ HF Spaces: lantern-and-lemma, ai-math-studio, gcpu-qwen4 (rental lane), ccru-num
 file; scratch dumps: repo_timeline.json, doc_timeline.json (hermes cache/scratch). Re-run the hub scan
 script before any publication to refresh dates.
 
+## 6b. ADDENDUM (2026-12-25) — OneDrive GitHub leg + Claude Code/Desktop artifacts
+
+The first sweep covered only E:\; a whole early-program leg lives under `C:\Users\akbon\OneDrive\Documents\GitHub` (all mirrored to vikingdude81 GitHub remotes):
+
+- `harmonic-field-consciousness` — 2025-12-01 → 2026-12-05, 145 commits. Mirror+derivatives of Lee Smart (2025) "Harmonic Field Model of Consciousness" (third-party source paper; our commits are analysis/figures — literature-leg evidence, not our preprint).
+- `helios-trajectory-analysis` — 2025-12-31 → 2026-11-05, 55 commits. QRNG analysis platform (40+ modules, consciousness metrics) — QRNG spine predecessor.
+- `lgi-executive` — 2026-02-09 → 2026-11-06, 16 commits. "Lattice-Governed Inference" — early LGI line predating motion-lgi.
+- `gabriels-horn` — 2026-08-08 → 2026-11-06, 3 commits. LBL §8.1 temperature-ladder experiment (Zenodo DOI family).
+- `FTTF-Holographic-RAG` — 2026-04-09 → 2026-10-27, 16 commits. FTTF holographic RAG implementation.
+- `FTTF-fournier (1)`, `attached_assets`, `AI-STOCK-AGENT-ANALYSIS-20-PRODUCTION` — no git; assets/adjacent.
+
+**Claude Code sessions** (`~/.claude/projects`): 23 JSONL transcripts, 215 MB, Sep–Dec 2026. Program-relevant: gabriels-horn (8 MB), harmonic-field-consciousness (52 MB), lgi-executive (2 MB), lpf-pipeline, Strata, munich-handbook-research. Local mtimes only — corroborating, not primary, timestamps.
+
+**Claude Desktop**: chat history is server-side (not on disk); local residues = scratch workspaces Sep–Nov 2026 + ccd-session-presets.json. For a durable record: claude.ai → Settings → Privacy → Export data → drop into vault.
+
+This pushes the program's GitHub-visible origin back to **2025-12-01** (harmonic-field-consciousness first commit).
+
 ## 7. Gaps / next actions
 1. **Consolidated update publication**: a single Zenodo deposit (report or v2 paper) citing both papers
    + concept DOIs + this ledger, timestamped ahead of the external claimant formalization. Requires Zenodo login —
