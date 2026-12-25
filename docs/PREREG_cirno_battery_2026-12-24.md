@@ -68,3 +68,23 @@ Previously declared seed namespaces (100-109, 110-129, 130-139) remain reserved;
 
 ### Disposition
 Battery re-enters execution only after this amendment is committed. B-A2 solver work continues as reference infrastructure. B-A1 harness must implement A2 endpoints before any training run.
+
+---
+
+## AMEND-2 (2026-12-25, pre-execution; appended per freeze rule)
+
+Trigger: dev-seed smoke runs (seed 9000, NOT confirmatory) exposed two measurement defects (documented in `probes/ba1/HARNESS_REPORT.md` F1/F3): (a) argmax policies vs the deterministic reference solver make all 100 games per seat identical -> Y in {0,0.5,1}, Delta in {0,+-0.5,+-1}: the +3pp CI adjudication operates on a degenerate discrete scale; (b) pure self-play REINFORCE at the frozen budget degenerates (TTT policy Y=0.0 < random floor 0.10; C4 self-play collapses to all-draws). No confirmatory seed has been spent under any prior spec.
+
+### A2'. Eval protocol (replaces eval clause of AMEND-1 A2 operationalization)
+200 sampled games per (checkpoint, k): 100 per seat, policy actions sampled at frozen temperature tau=1.0; the action-seed sequence is FROZEN per (checkpoint, seat) and SHARED across the k=3 and k=4 evaluations (common random numbers) to minimize paired variance. Reference solver unchanged (optimal, lowest-index tie-break).
+
+### A2''. Training soundness (single protocol change; all other hyperparameters remain frozen)
+Opponent mixing: within each update, each self-play opponent is the current policy with probability 0.5, else drawn uniformly from the 5 most recent update checkpoints. Motivated by (b); standard self-play stabilization; claimant's own protocol is unspecified beyond 'self-play with special schedule', so this is documented as our frozen choice.
+
+### A2'''. Competence gate (per run, before adjudication; prevents measuring depth effects on unviable policies)
+Gate(checkpoint at k=3) = Y >= random floor + 0.15 (ttt >= 0.25; c4 >= 0.375), same eval protocol as A2'. Gate-failing runs are reported and EXCLUDED from the paired-t for that config; if a config retains <8 gated-in seeds, that config contributes no adjudication evidence (counts toward INCONCLUSIVE). Exclusion counts are reported per config.
+
+### A2'''' Lane and determinism
+Confirmatory battery runs on the 5070 Ti (E:\research\cirno-lane\.venv, torch 2.11.0+cu128, CUDA_VISIBLE_DEVICES=1 pin) per user decision. Self-test T4 must be re-run on that lane; if GPU reruns are not bit-identical, the battery falls back to the CPU lane (bit-stable, verified 12-25) with the lane switch recorded.
+
+Seeds 100-109 remain unspent at commit of this amendment.
