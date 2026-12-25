@@ -34,3 +34,37 @@ Rules: all arms run on hub 5070Ti / X99 lanes (free local GPU per user cost pref
 
 ## Namespace
 probes/ba1/, probes/ba3/, probes/ba4/; results docs RESULTS_battery_<date>.md. No shared cluster state touched; jobs routed via fleet (id prefix `cirno-`).
+
+
+---
+
+## AMEND-1 (2026-12-25, pre-execution; appended per freeze rule — original text above unchanged)
+
+Trigger: ChatGPT "Dot" fresh-context design review (archived: `docs/reviews/chatgpt-review-prereg-cirno-battery-2026-12-25.md`; verdict REJECT-as-frozen) + primary-source re-verification of the claimant's 2026-12-18 disclosure via the X permalink (visible-only capture).
+
+### A1. Corrected target claims (primary-source verified, supersedes the framing above)
+His own numbers, verbatim sequence: 32K self-play model loses 80-90% to 50MB models -> loop-one-layer trick (effective 128K; train k=3, infer k=4 "did better") + schedule -> wins 40% -> "algebraic lift" to different algebra -> wins 70% -> 16K in new algebra -> performance UP, training cycles DOWN -> 4K -> "beating the state of the art 90% of the time" -> zero-parameter single equation -> "wasn't as strong as the small but trained one (winning just 60-75% of the time)".
+Corrections: (i) the 90% figure belongs to the TRAINED 4K model, NOT the zero-parameter equation (which he self-rates weaker at 60-75%); (ii) he never names his game but describes it as "so deep and complex that it's basically impossible to fully enumerate" — our tic-tac-toe / 4x4-Connect-4 battery therefore tests mechanism PORTABILITY in tractable instances, not his exact setup; (iii) the 3->4 inference-depth gain is reported BEFORE his algebraic lift; inverted scaling occurs after it — treated as separate observations, no conflation.
+
+### A2. B-A1 amendments (blocking fixes)
+- Primary endpoint: seat-balanced NON-LOSS probability vs a frozen optimal/reference opponent (both games are draws under perfect play; win-rate vs optimal is a degenerate floor, vs random a ceiling). Win-rate vs random retained as descriptive only; W/D/L reported separately.
+- Frozen estimand: Delta_{c,s} = Y_c,s(k_infer=4) - Y_c,s(k_infer=3) at k_train=3, SAME checkpoint, matched eval conditions; other depths descriptive.
+- Adjudication replaces PASS/NULL (which can fire simultaneously): SUPPORTED = >=3 configs with lower 95% CI bound >= +3pp; BELOW TARGET = >=2 configs with upper CI bound < +3pp; else INCONCLUSIVE. Seed-level paired-t intervals; 10 seeds give half-width ~0.715*s_delta (acknowledged; INCONCLUSIVE is a legitimate outcome). Training seeds are the replication unit; evaluation-game counts frozen; optimal-action tie-breaking and seat allocation frozen.
+
+### A3. B-A2 demotion
+B-A2 is NO LONGER an independent falsification arm. Finite solvability of the selected games does not address his claim (his game is described as non-enumerable; a retrograde database is not a compact transferable analytic representation; zero *learned* parameters != zero representational cost). B-A2 retained ONLY as the exact reference solver for A2-optimal play; record its storage/compute cost. SOTA-comparison and universal infeasibility-threshold deliverables removed.
+
+### A4. B-A3 amendments (blocking fixes)
+- Distinguish and do not conflate: (a) inverted scaling (performance declines with params under fixed protocol), (b) depth-capacity substitution, (c) algebraic lift (representation change exposes simpler solution). Confirmatory claim restricted to (a).
+- Statistic frozen: seed-level OLS slope beta_{c,s} = slope(log2 P, Y_c,s(P, k_infer=4)) in pp per parameter doubling; one primary inference depth = 4; equal-weight configuration aggregate within seed; 20 seed-level values drive inference; individual configs descriptive. Stability rule frozen: >=15/20 seed aggregates negative (zero counts non-negative). 99% individual intervals (Bonferroni for simultaneous 95%).
+- Optimization-confound controls: frozen update budget / self-play exposure / LR schedule / checkpoint rule per capacity; hardware lane recorded independently of capacity.
+- Ship-plan phrase "inverted scaling => liftable structure" WITHDRAWN — no operational liftability definition exists in the design. Defensible framing: "Inference Depth and Representational Capacity in Solved Self-Play Games". Cross-lane (LPF-KAN / FourD) comparisons are analogies of form, not evidence of one mechanism.
+
+### A5. B-A4
+DEFERRED invoked now (before execution), per review: latency-vs-rate-coded SNN comparison instantiates none of the claimed physical mechanism.
+
+### A6. Seeds
+Previously declared seed namespaces (100-109, 110-129, 130-139) remain reserved; B-A4 seeds 130-139 frozen unused under deferral. Confirmatory runs use the amended estimands above; no seeds spent to date.
+
+### Disposition
+Battery re-enters execution only after this amendment is committed. B-A2 solver work continues as reference infrastructure. B-A1 harness must implement A2 endpoints before any training run.
