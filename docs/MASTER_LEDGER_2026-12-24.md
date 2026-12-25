@@ -68,12 +68,12 @@ HF Spaces: lantern-and-lemma, ai-math-studio, gcpu-qwen4 (rental lane), ccru-num
 
 ## 6. Reproduction of this ledger
 `git log --format=%ai --name-only --diff-filter=AMR` per repo → first-add date per PREREG/RESULTS/audit
-file; scratch dumps: repo_timeline.json, doc_timeline.json (hermes cache/scratch). Re-run the hub scan
+file; scratch dumps: repo_timeline.json, doc_timeline.json (local cache). Re-run the hub scan
 script before any publication to refresh dates.
 
 ## 6b. ADDENDUM (2026-12-25) — OneDrive GitHub leg + Claude Code/Desktop artifacts
 
-The first sweep covered only E:\; a whole early-program leg lives under `C:\Users\akbon\OneDrive\Documents\GitHub` (all mirrored to vikingdude81 GitHub remotes):
+The first sweep covered only E:\; a whole early-program leg lives under `~/Documents/GitHub` (all mirrored to vikingdude81 GitHub remotes):
 
 - `harmonic-field-consciousness` — 2025-12-01 → 2026-12-05, 145 commits. Mirror+derivatives of Lee Smart (2025) "Harmonic Field Model of Consciousness" (third-party source paper; our commits are analysis/figures — literature-leg evidence, not our preprint).
 - `helios-trajectory-analysis` — 2025-12-31 → 2026-11-05, 55 commits. QRNG analysis platform (40+ modules, consciousness metrics) — QRNG spine predecessor.

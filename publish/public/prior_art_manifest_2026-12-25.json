@@ -1,0 +1,269 @@
+{
+  "title": "Program repository prior-art manifest (appendix)",
+  "generated_utc": "2026-12-25T07:45:45Z",
+  "method": "For each repository: first-commit SHA, author and committer dates (ISO 8601), tree SHA, cumulative commit count, full first-commit subject, and the public remote URL at which every SHA is independently resolvable. Derived locally with `git log --reverse`; re-derivable by cloning the listed remotes. Where a commit predates heavy theme work, `earliest_thematic_commit` gives the first commit whose DIFF introduces a load-bearing program term (found via `git log -S`), so the anchor is the content, not the scaffold.",
+  "qualification": "Inclusion identifies repositories maintained or developed by the author in connection with the research program. It does not assert exclusive authorship of all contained material; third-party dependencies, adapted implementations, and source materials remain subject to their respective attribution and licensing terms.",
+  "caveat": "Git author/committer dates are locally set and do not by themselves establish when content became publicly accessible. The externally checkable facts are: (a) the commit/tree SHAs as they exist on the listed public remotes today, (b) the earliest thematic content-anchor commit per repository, and (c) this manifest's own publication, which is itself timestamped by its deposit DOI.",
+  "repos": [
+    {
+      "repo": "LOCAL_Ai",
+      "first_commit_sha": "67ecff2460b21e193e3448472b8c0c3cd4fbb937",
+      "author_date": "2025-08-10T22:07:14Z",
+      "committer_date": "2025-08-10T22:07:14Z",
+      "tree_sha": "4904178ba1a2927690ee241bad7859174c153f58",
+      "commits_to_date": 104,
+      "remote": "https://github.com/vikingdude81/LOCAL_Ai.git",
+      "subject": "Initial commit",
+      "note": "Author's personal project workspace; unrelated to the open-source LocalAI project of similar name.",
+      "earliest_thematic_commit": {
+        "date": "2025-08-11T03:49:37Z",
+        "term": "holographic",
+        "sha": "c1f4af5327319651eef7fb37bf2aac2d0573907e",
+        "subject": "Checkpoint before assistant change: Enhance the game engine with detailed instructions and lore"
+      }
+    },
+    {
+      "repo": "harmonic-field-consciousness",
+      "first_commit_sha": "2b12ad085a70b930aa00a1e6d7332c5bddd01479",
+      "author_date": "2025-12-01T20:29:38Z",
+      "committer_date": "2025-12-01T20:29:38Z",
+      "tree_sha": "fe3814772b348386ab3f267ad46aa59a3248416b",
+      "commits_to_date": 145,
+      "remote": "https://github.com/vikingdude81/harmonic-field-consciousness.git",
+      "subject": "Initial commit",
+      "note": "Program origin repository; contains the earliest formulation of the bearer/entanglement-of-identity hypotheses.",
+      "earliest_thematic_commit": {
+        "date": "2026-07-12T14:56:39-07:00",
+        "term": "bearer",
+        "sha": "8115b7c9e43bd38c00ccfe9e2bd4d3995dfd7507",
+        "subject": "Bridge & audit: circuit v3.5.1, submodule fix, hygiene, and canonical framework docs"
+      }
+    },
+    {
+      "repo": "helios-trajectory-analysis",
+      "first_commit_sha": "f350a00746b5efd78a1930b88a8dc650f03a2a66",
+      "author_date": "2025-12-31T15:19:10-08:00",
+      "committer_date": "2025-12-31T15:19:10-08:00",
+      "tree_sha": "efc01da3404099202a884b7b28205004fdd67353",
+      "commits_to_date": 55,
+      "remote": "https://github.com/vikingdude81/helios-trajectory-analysis.git",
+      "subject": "Initial commit"
+    },
+    {
+      "repo": "oracle-engine",
+      "first_commit_sha": "ef78174a2e2166d7a51ac426a7554172f79f2d44",
+      "author_date": "2026-01-14T00:15:21-08:00",
+      "committer_date": "2026-01-14T00:15:21-08:00",
+      "tree_sha": "f307178a9f8eab19fbbbff408698c2dc124b9eab",
+      "commits_to_date": 27,
+      "remote": "https://github.com/vikingdude81/oracle-engine.git",
+      "subject": "Initial commit",
+      "note": "Author's forecasting/odds research engine (research tooling, not a commercial product)."
+    },
+    {
+      "repo": "lgi-executive",
+      "first_commit_sha": "0aa82c137220f8687a2d83cc5cdff966a5b3a3dd",
+      "author_date": "2026-02-09T23:28:24-08:00",
+      "committer_date": "2026-02-09T23:28:24-08:00",
+      "tree_sha": "9d86a79ed02c5ccd2b2aef1ef8bd0e01cf121755",
+      "commits_to_date": 16,
+      "remote": "https://github.com/vikingdude81/lgi-executive.git",
+      "subject": "feat: LGI Executive v0  Rust workspace with 7 crates + HarmonicGPT worker",
+      "note": "HarmonicGPT is the author's own worker component within this program."
+    },
+    {
+      "repo": "qrng-analysis-toolkit",
+      "first_commit_sha": "91d5207b4d85e126a498c025eb8a975cf69a22f5",
+      "author_date": "2026-02-23T12:53:27-08:00",
+      "committer_date": "2026-02-23T12:53:27-08:00",
+      "tree_sha": "703d47808e2b822de7e20cf4dcf9709062e9edd7",
+      "commits_to_date": 9,
+      "remote": "https://github.com/vikingdude81/qrng-analysis-toolkit.git",
+      "subject": "Initial commit: QRNG Analysis Toolkit"
+    },
+    {
+      "repo": "Ising-Decoding",
+      "first_commit_sha": "e193c44ed61519093f482f7eb5b3da8495e63ccf",
+      "author_date": "2026-03-03T01:07:11Z",
+      "committer_date": "2026-03-03T01:07:11Z",
+      "tree_sha": "5a37dde052c20f4f99a5d6bccaeae01dfb0b56d7",
+      "commits_to_date": 70,
+      "remote": "https://github.com/vikingdude81/Ising-Decoding.git",
+      "subject": "Initial commit"
+    },
+    {
+      "repo": "FourD",
+      "first_commit_sha": "1774a599ca4c074b4e36478ad11f2900c5dfc1be",
+      "author_date": "2026-03-09T11:33:53-07:00",
+      "committer_date": "2026-03-09T11:33:53-07:00",
+      "tree_sha": "030ae8a613d2aec9f254faa81a80c6c9649efb33",
+      "commits_to_date": 186,
+      "remote": "https://github.com/vikingdude81/FourD.git",
+      "subject": "Initial commit",
+      "earliest_thematic_commit": {
+        "date": "2026-04-15T19:54:17-07:00",
+        "term": "holographic",
+        "sha": "905515541f4e3aeb7f0f6c20b15d5fc1c5419030",
+        "subject": "Add boundary negotiation hypothesis tests (5-part validation)"
+      }
+    },
+    {
+      "repo": "munich-handbook-research",
+      "first_commit_sha": "4051a76512aeb18f317f6b6fd3c3a9c975fa758f",
+      "author_date": "2026-04-05T13:43:04-07:00",
+      "committer_date": "2026-04-05T13:43:04-07:00",
+      "tree_sha": "adb2c0e72cc3c14d53cfc783e571bfc6410d8b6d",
+      "commits_to_date": 51,
+      "remote": "https://github.com/vikingdude81/munich-handbook-research.git",
+      "subject": "Initial commit: Munich Handbook research database",
+      "note": "Research corpus ABOUT a historical source text (IIIF/OCR pipeline); the source material remains subject to its own rights.",
+      "earliest_thematic_commit": {
+        "date": "2026-04-05T13:43:04-07:00",
+        "term": "bearer",
+        "sha": "4051a76512aeb18f317f6b6fd3c3a9c975fa758f",
+        "subject": "Initial commit: Munich Handbook research database"
+      }
+    },
+    {
+      "repo": "lgi-experimental",
+      "first_commit_sha": "47a041ca47d3e81e2b4004732142558102c4f621",
+      "author_date": "2026-04-05T13:59:39-07:00",
+      "committer_date": "2026-04-05T13:59:39-07:00",
+      "tree_sha": "1919596710f99e4aec977d8747443a61a6e65ab9",
+      "commits_to_date": 18,
+      "remote": "https://github.com/vikingdude81/lgi-experimental.git",
+      "subject": "Initial commit: Motion-LGI worker + lgi-executive integration",
+      "earliest_thematic_commit": {
+        "date": "2026-11-25T14:31:00-08:00",
+        "term": "bearer",
+        "sha": "475d4f14f0e3f100a5ac005f38937cbac18a8998",
+        "subject": "worker_bearer: SDE over trained bearer SpectralTransformer flow stages (M-series ckpts, JAX-ported t"
+      }
+    },
+    {
+      "repo": "FTTF-Holographic-RAG",
+      "first_commit_sha": "7010625ba0f10548c5a76da8725b82e6cfe614c2",
+      "author_date": "2026-04-09T22:23:09-07:00",
+      "committer_date": "2026-04-09T22:23:09-07:00",
+      "tree_sha": "23e0156b58bc65a86804d2bb1cbfdb7d9845068d",
+      "commits_to_date": 16,
+      "remote": "https://github.com/vikingdude81/FTTF-Holographic-RAG.git",
+      "subject": "Initial release: FTTF Holographic RAG v0.1.0",
+      "earliest_thematic_commit": {
+        "date": "2026-04-09T22:23:09-07:00",
+        "term": "holographic",
+        "sha": "7010625ba0f10548c5a76da8725b82e6cfe614c2",
+        "subject": "Initial release: FTTF Holographic RAG v0.1.0"
+      }
+    },
+    {
+      "repo": "qrng_sonifier",
+      "first_commit_sha": "77704d7c33bd7a0a276ce64250b17e67d61ac720",
+      "author_date": "2026-04-13T19:40:59-07:00",
+      "committer_date": "2026-04-13T19:40:59-07:00",
+      "tree_sha": "0f72bf97dea9b5e7d7f4982d9eb787b50ad710e5",
+      "commits_to_date": 8,
+      "remote": "https://github.com/vikingdude81/qrng_sonifier.git",
+      "subject": "Initial commit: QRNG Sonifier project"
+    },
+    {
+      "repo": "REGIME-DETECTOR",
+      "first_commit_sha": "6ad53aef72a93e6d59d632c3f60e8456e2a4d981",
+      "author_date": "2026-04-23T22:03:58-07:00",
+      "committer_date": "2026-04-23T22:03:58-07:00",
+      "tree_sha": "3d29288df394f05bd23531941832505b5cb999e2",
+      "commits_to_date": 5,
+      "remote": "https://github.com/vikingdude81/REGIME-DETECTOR.git",
+      "subject": "REGIME.6 v4: Go API server, React dashboard, full scoring tests",
+      "note": "Initial commit imports work begun privately before repository creation; repository date marks public availability, not project inception.",
+      "earliest_thematic_commit": {
+        "date": "2026-04-23T22:04:41-07:00",
+        "term": "bearer",
+        "sha": "00dfe31099a4ef527ff9e3d0e62293bf02ce713d",
+        "subject": "REGIME.6 v4: Go API server, React dashboard, full scoring tests"
+      }
+    },
+    {
+      "repo": "continuant-probe",
+      "first_commit_sha": "1f4ccf5344a7dcda66044325ffb02afd33afc7f3",
+      "author_date": "2026-07-12T16:12:55-07:00",
+      "committer_date": "2026-07-12T16:12:55-07:00",
+      "tree_sha": "d2419f9aac66cb1e1bbc34978bf0090eb00987fb",
+      "commits_to_date": 64,
+      "remote": "https://github.com/vikingdude81/continuant-probe.git",
+      "subject": "Initial commit: Continuant Probe v0.1 — evolutionary consequence machinery, extracted and reframed",
+      "earliest_thematic_commit": {
+        "date": "2026-07-12T16:12:55-07:00",
+        "term": "holographic",
+        "sha": "1f4ccf5344a7dcda66044325ffb02afd33afc7f3",
+        "subject": "Initial commit: Continuant Probe v0.1 — evolutionary consequence machinery, extracted and reframed"
+      }
+    },
+    {
+      "repo": "constitutive-gpt",
+      "first_commit_sha": "208830cb2ca238559a757505d8100de44a99f997",
+      "author_date": "2026-08-08T10:23:36-07:00",
+      "committer_date": "2026-08-08T10:23:36-07:00",
+      "tree_sha": "8c4b499670322ef82126f46d6f2b586e43ad70ea",
+      "commits_to_date": 3,
+      "remote": "https://github.com/vikingdude81/constitutive-gpt.git",
+      "subject": "Constitutive GPT: incorporated sequence model where identity is load-bearing",
+      "earliest_thematic_commit": {
+        "date": "2026-08-08T10:23:36-07:00",
+        "term": "bearer",
+        "sha": "208830cb2ca238559a757505d8100de44a99f997",
+        "subject": "Constitutive GPT: incorporated sequence model where identity is load-bearing"
+      }
+    },
+    {
+      "repo": "gabriels-horn",
+      "first_commit_sha": "9aa8563948f1e443bf10ddf439c3a9832eac1798",
+      "author_date": "2026-08-08T10:37:11-07:00",
+      "committer_date": "2026-08-08T10:37:11-07:00",
+      "tree_sha": "14a8cc7ae75baaa2f0208734661aaebed54fc6e8",
+      "commits_to_date": 3,
+      "remote": "https://github.com/vikingdude81/gabriels-horn.git",
+      "subject": "Gabriel's Horn inference experiment: 1/x entropy-decay logits processor",
+      "earliest_thematic_commit": {
+        "date": "2026-08-08T10:37:11-07:00",
+        "term": "Gabriel",
+        "sha": "9aa8563948f1e443bf10ddf439c3a9832eac1798",
+        "subject": "Gabriel's Horn inference experiment: 1/x entropy-decay logits processor"
+      }
+    },
+    {
+      "repo": "motion-lgi",
+      "first_commit_sha": "13b126977561d236b12d9f2b013b09c06f473c25",
+      "author_date": "2026-10-14T10:03:18-07:00",
+      "committer_date": "2026-10-14T10:03:18-07:00",
+      "tree_sha": "93b23aa85a738dfd335e3d8cdb34eb506f1be69d",
+      "commits_to_date": 13,
+      "remote": "https://github.com/vikingdude81/motion-lgi.git",
+      "subject": "motion-lgi: initial commit + NanoGPT crossover probe (construction-order results, 2026-10-14)",
+      "note": "Builds on open-source NanoGPT architecture; author contributions are the LGI measurement/flow layers, not the base model.",
+      "earliest_thematic_commit": {
+        "date": "2026-10-14T10:03:18-07:00",
+        "term": "bearer",
+        "sha": "13b126977561d236b12d9f2b013b09c06f473c25",
+        "subject": "motion-lgi: initial commit + NanoGPT crossover probe (construction-order results, 2026-10-14)"
+      }
+    },
+    {
+      "repo": "theology-philosophy-archive",
+      "first_commit_sha": "31a5732c05dbb5e2d3c085038efc943dfc1d306f",
+      "author_date": "2026-10-19T10:12:32-07:00",
+      "committer_date": "2026-10-19T10:12:32-07:00",
+      "tree_sha": "d28a7dd17371c6967b411fd78677c3fc626a94fa",
+      "commits_to_date": 115,
+      "remote": "https://github.com/vikingdude81/theology-philosophy-archive.git",
+      "subject": "Ingest: Explaining God And Time (2026-09-20..10-18) + topic notes",
+      "note": "Supporting intellectual archive of third-party texts and notes; inclusion does not assert authorship of archived material.",
+      "earliest_thematic_commit": {
+        "date": "2026-10-19T10:23:03-07:00",
+        "term": "bearer",
+        "sha": "11c0fc9aaf062362737b6760d53e65b6c298f0ee",
+        "subject": "Ingest: Augustine Memory Analysis (2026-10-12) + 3 topic notes + index update"
+      }
+    }
+  ]
+}
