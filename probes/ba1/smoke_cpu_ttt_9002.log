@@ -1,0 +1,73 @@
+[cirno-ba1-ttt-H64-s9002] device=cpu threads=8 torch=2.14.0+cpu updates=4000 games/update=32 k_eval=[3, 4]
+  [train] update 500/4000  loss=-0.0192  wdl(X)=(21, 2, 9)  elapsed=9.1s
+  [train] update 1000/4000  loss=-0.0273  wdl(X)=(12, 0, 20)  elapsed=18.1s
+  [train] update 1500/4000  loss=-0.0286  wdl(X)=(2, 30, 0)  elapsed=26.7s
+  [train] update 2000/4000  loss=0.0325  wdl(X)=(3, 28, 1)  elapsed=36.0s
+  [train] update 2500/4000  loss=-0.0697  wdl(X)=(29, 1, 2)  elapsed=45.5s
+  [train] update 3000/4000  loss=-0.0769  wdl(X)=(24, 1, 7)  elapsed=54.6s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=64.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=73.7s
+[cirno-ba1-ttt-H64-s9002] DONE train=74.7s eval=0.2s total=74.9s cores~7.9 Y_k3=0.485 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.485,
+ "Y_k4": 0.5,
+ "Delta": 0.015000000000000013,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 97,
+  "losses": 103,
+  "Y": 0.485,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 97,
+    "losses": 3,
+    "Y": 0.97
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 538265517,
+   "O": 538265518
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 538265517,
+   "O": 538265518
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 538265517,
+  "O": 538265518
+ }
+}
+EXIT=0

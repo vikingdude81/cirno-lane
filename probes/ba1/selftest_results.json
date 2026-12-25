@@ -1,0 +1,286 @@
+{
+ "lane": "cpu",
+ "torch": "2.14.0+cpu",
+ "t1_reference_100pct": {
+  "ttt": {
+   "wins": 0,
+   "draws": 200,
+   "losses": 0,
+   "Y": 1.0,
+   "seat_wdl": {
+    "X": {
+     "wins": 0,
+     "draws": 100,
+     "losses": 0,
+     "Y": 1.0
+    },
+    "O": {
+     "wins": 0,
+     "draws": 100,
+     "losses": 0,
+     "Y": 1.0
+    }
+   },
+   "tau": 1.0,
+   "seeds": null,
+   "n_per_seat": 100,
+   "wall_s": 0.21,
+   "pass": true
+  },
+  "c4": {
+   "wins": 0,
+   "draws": 200,
+   "losses": 0,
+   "Y": 1.0,
+   "seat_wdl": {
+    "X": {
+     "wins": 0,
+     "draws": 100,
+     "losses": 0,
+     "Y": 1.0
+    },
+    "O": {
+     "wins": 0,
+     "draws": 100,
+     "losses": 0,
+     "Y": 1.0
+    }
+   },
+   "tau": 1.0,
+   "seeds": null,
+   "n_per_seat": 100,
+   "wall_s": 0.92,
+   "pass": true
+  },
+  "pass": true
+ },
+ "t2_random_floors": {
+  "ttt": {
+   "wins": 0,
+   "draws": 18,
+   "losses": 182,
+   "Y": 0.09,
+   "seat_wdl": {
+    "X": {
+     "wins": 0,
+     "draws": 18,
+     "losses": 82,
+     "Y": 0.18
+    },
+    "O": {
+     "wins": 0,
+     "draws": 0,
+     "losses": 100,
+     "Y": 0.0
+    }
+   },
+   "tau": 1.0,
+   "seeds": {
+    "X": 929619418,
+    "O": 929619419
+   },
+   "n_per_seat": 100,
+   "wall_s": 0.13,
+   "threshold": 0.15,
+   "pass": true
+  },
+  "c4": {
+   "wins": 0,
+   "draws": 35,
+   "losses": 165,
+   "Y": 0.175,
+   "seat_wdl": {
+    "X": {
+     "wins": 0,
+     "draws": 13,
+     "losses": 87,
+     "Y": 0.13
+    },
+    "O": {
+     "wins": 0,
+     "draws": 22,
+     "losses": 78,
+     "Y": 0.22
+    }
+   },
+   "tau": 1.0,
+   "seeds": {
+    "X": 1445881742,
+    "O": 1445881743
+   },
+   "n_per_seat": 100,
+   "wall_s": 0.82,
+   "threshold": 0.4,
+   "pass": true
+  },
+  "pass": true
+ },
+ "t3_loop_k1_equiv": {
+  "d_in27_H64": {
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "d_in48_H32": {
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "pass": true
+ },
+ "t4_determinism": {
+  "ttt": {
+   "game": "ttt",
+   "H": 32,
+   "seed": 9001,
+   "updates": 200,
+   "lane": "cpu",
+   "device": "cpu",
+   "cuda_device": null,
+   "torch_version": "2.14.0+cpu",
+   "loss_trace_identical": true,
+   "max_abs_loss_diff": 0.0,
+   "eval_wdl_identical": true,
+   "wdl_k3": {
+    "wins": 0,
+    "draws": 11,
+    "losses": 189,
+    "Y": 0.055,
+    "seat_wdl": {
+     "X": {
+      "wins": 0,
+      "draws": 11,
+      "losses": 89,
+      "Y": 0.11
+     },
+     "O": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 100,
+      "Y": 0.0
+     }
+    },
+    "tau": 1.0,
+    "seeds": {
+     "X": 446317444,
+     "O": 446317445
+    },
+    "n_per_seat": 100
+   },
+   "wdl_k4": {
+    "wins": 0,
+    "draws": 11,
+    "losses": 189,
+    "Y": 0.055,
+    "seat_wdl": {
+     "X": {
+      "wins": 0,
+      "draws": 11,
+      "losses": 89,
+      "Y": 0.11
+     },
+     "O": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 100,
+      "Y": 0.0
+     }
+    },
+    "tau": 1.0,
+    "seeds": {
+     "X": 446317444,
+     "O": 446317445
+    },
+    "n_per_seat": 100
+   },
+   "eval_seeds": {
+    "X": 446317444,
+    "O": 446317445
+   },
+   "Y_k3": 0.055,
+   "Y_k4": 0.055,
+   "Delta": 0.0,
+   "gate_pass": false,
+   "wall_s_rep1": 6.7,
+   "wall_s_rep2": 6.9,
+   "pass": true
+  },
+  "c4": {
+   "game": "c4",
+   "H": 32,
+   "seed": 9001,
+   "updates": 200,
+   "lane": "cpu",
+   "device": "cpu",
+   "cuda_device": null,
+   "torch_version": "2.14.0+cpu",
+   "loss_trace_identical": true,
+   "max_abs_loss_diff": 0.0,
+   "eval_wdl_identical": true,
+   "wdl_k3": {
+    "wins": 0,
+    "draws": 38,
+    "losses": 162,
+    "Y": 0.19,
+    "seat_wdl": {
+     "X": {
+      "wins": 0,
+      "draws": 11,
+      "losses": 89,
+      "Y": 0.11
+     },
+     "O": {
+      "wins": 0,
+      "draws": 27,
+      "losses": 73,
+      "Y": 0.27
+     }
+    },
+    "tau": 1.0,
+    "seeds": {
+     "X": 1818586794,
+     "O": 1818586795
+    },
+    "n_per_seat": 100
+   },
+   "wdl_k4": {
+    "wins": 0,
+    "draws": 36,
+    "losses": 164,
+    "Y": 0.18,
+    "seat_wdl": {
+     "X": {
+      "wins": 0,
+      "draws": 14,
+      "losses": 86,
+      "Y": 0.14
+     },
+     "O": {
+      "wins": 0,
+      "draws": 22,
+      "losses": 78,
+      "Y": 0.22
+     }
+    },
+    "tau": 1.0,
+    "seeds": {
+     "X": 1818586794,
+     "O": 1818586795
+    },
+    "n_per_seat": 100
+   },
+   "eval_seeds": {
+    "X": 1818586794,
+    "O": 1818586795
+   },
+   "Y_k3": 0.19,
+   "Y_k4": 0.18,
+   "Delta": -0.010000000000000009,
+   "gate_pass": false,
+   "wall_s_rep1": 11.7,
+   "wall_s_rep2": 11.5,
+   "pass": true
+  },
+  "pass": true,
+  "gpu_bit_stability": "cpu lane: CPU bit-stability verified across separate processes (torch 2.14.0+cpu, cuda_available=False). GPU bit-stability measured on the gpu lane (separate invocation, cu128 venv, CUDA_VISIBLE_DEVICES=1)."
+ },
+ "all_pass": true
+}

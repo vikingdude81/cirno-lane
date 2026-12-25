@@ -88,3 +88,9 @@ Gate(checkpoint at k=3) = Y >= random floor + 0.15 (ttt >= 0.25; c4 >= 0.375), s
 Confirmatory battery runs on the 5070 Ti (E:\research\cirno-lane\.venv, torch 2.11.0+cu128, CUDA_VISIBLE_DEVICES=1 pin) per user decision. Self-test T4 must be re-run on that lane; if GPU reruns are not bit-identical, the battery falls back to the CPU lane (bit-stable, verified 12-25) with the lane switch recorded.
 
 Seeds 100-109 remain unspent at commit of this amendment.
+
+---
+
+## AMEND-3 (2026-12-25, pre-execution; appended per freeze rule — lane switch by measurement)
+
+Measured at full frozen budget, like-for-like (ttt H64 seed 9003): CPU 74.9 s vs 5070 Ti GPU 281.6 s per run (3.76x; ~6x at H32). Tiny nets (H<=256, batch 32) are kernel-launch-bound; the GPU loses. GPU lane IS verified bit-stable (self-tests T1-T4 ALL PASS on 5070 Ti) but the confirmatory battery is fixed on the CPU lane (E:\lpf_pipeline venv, torch 2.14.0+cpu, --device cpu --threads 8, 4 concurrent workers) for wall-time AND because training RNG streams diverge across lanes (same seed, different trajectory — observed: ttt s9003 CPU Y_k3=0.225 vs GPU 0.095), so exactly one lane is meaningful for paired inference. GPU lane reserved for future cross-lane replication, recorded as lane-confounded. Battery = 80 runs (2 games x H {32,64,128,256} x seeds 100-109), ids cirno-ba1-<game>-H<h>-s<seed>. Zero confirmatory seeds spent at commit of this amendment.
