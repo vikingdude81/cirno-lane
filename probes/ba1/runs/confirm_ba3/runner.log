@@ -1,0 +1,2670 @@
+[cirno-ba3-ttt-H32-s111] device=cpu threads=8 torch=2.14.0+cpu updates=4000 games/update=32 k_eval=[3, 4]
+  [train] update 500/4000  loss=0.0928  wdl(X)=(20, 3, 9)  elapsed=15.5s
+  [train] update 1000/4000  loss=-0.0514  wdl(X)=(32, 0, 0)  elapsed=40.2s
+  [train] update 1500/4000  loss=0.0372  wdl(X)=(3, 27, 2)  elapsed=65.3s
+  [train] update 2000/4000  loss=0.0338  wdl(X)=(29, 2, 1)  elapsed=89.0s
+  [train] update 2500/4000  loss=-0.0302  wdl(X)=(12, 20, 0)  elapsed=112.1s
+  [train] update 3000/4000  loss=-0.0832  wdl(X)=(27, 5, 0)  elapsed=134.3s
+  [train] update 3500/4000  loss=-0.1305  wdl(X)=(29, 0, 3)  elapsed=157.3s
+  [train] update 4000/4000  loss=-0.1161  wdl(X)=(30, 1, 1)  elapsed=174.2s
+[cirno-ba3-ttt-H32-s113] DONE train=176.3s eval=0.3s total=176.6s cores~4.5 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1802287297,
+   "O": 1802287298
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1802287297,
+   "O": 1802287298
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1802287297,
+  "O": 1802287298
+ }
+}
+5,
+  "O": 1209850956
+ }
+}
+[cirno-ba3-ttt-H32-s115] device=cpu threads=8 torch=2.14.0+cpu updates=4000 games/update=32 k_eval=[3, 4]
+  [train] update 500/4000  loss=-0.0150  wdl(X)=(22, 3, 7)  elapsed=23.2s
+  [train] update 1000/4000  loss=0.0337  wdl(X)=(13, 14, 5)  elapsed=39.4s
+  [train] update 1500/4000  loss=0.0101  wdl(X)=(6, 23, 3)  elapsed=52.0s
+  [train] update 2000/4000  loss=-0.0156  wdl(X)=(0, 30, 2)  elapsed=64.6s
+  [train] update 2500/4000  loss=-0.0350  wdl(X)=(2, 29, 1)  elapsed=77.5s
+  [train] update 3000/4000  loss=-0.0292  wdl(X)=(2, 30, 0)  elapsed=89.9s
+  [train] update 3500/4000  loss=-0.0730  wdl(X)=(31, 1, 0)  elapsed=101.4s
+  [train] update 4000/4000  loss=-0.0542  wdl(X)=(32, 0, 0)  elapsed=113.6s
+[cirno-ba3-ttt-H32-s114] DONE train=115.0s eval=0.3s total=115.3s cores~6.4 Y_k3=0.08 Y_k4=0.04 gate_pass=False
+{
+ "Y_k3": 0.08,
+ "Y_k4"  [train] update 4000/4000  loss=-0.0572  wdl(X)=(31, 0, 1)  elapsed=104.5s
+[cirno-ba3-ttt-H32-s117] DONE train=105.8s eval=0.3s total=106.1s cores~6.8 Y_k3=0.005 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.005,
+ "Y_k4": 0.0,
+ "Delta": -0.005,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 1,
+  "losses": 199,
+  "Y": 0.005,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 99,
+    "Y": 0.01
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1551261238,
+   "O": 1551261239
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1551261238,
+   "O": 1551261239
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds":  [train] update 1000/4000  loss=0.1  [train] update 500/4000  loss=0.0835   [train] update 1500/4000  loss=-0  [train] update 1000/4000  loss=-0.2224   [train] update 2000/4000  loss=0.0050  wdl(X)=(5, 25, 2)  elapsed=50.2s
+  [train] update 2500/4000  loss=-0.0030  wdl(X)=(32, 0, 0)  elapsed=61.9s
+  [train] update 3000/4000  loss=-0.0314  wdl(X)=(26, 3, 3)  elapsed=72.9s
+  [train] update 3500/4000  loss=-0.2941  wdl(X)=(31, 1, 0)  elapsed=84.9s
+  [train] update 4000/4000  loss=-0.2828  wdl(X)=(31, 1, 0)  elapsed=95.2s
+[cirno-ba3-ttt-H32-s118] DONE train=96.4s eval=0.3s total=96.7s cores~7.4 Y_k3=0.445 Y_k4=0.48 gate_pass=True
+{
+ "Y_k3": 0.445,
+ "Y_k4"  [train] update 3500/4000  loss=-0.3242  wdl(X)=(32, 0, 0)  elapsed=75.4s
+  [train] update 4000/4000  loss=-0.1877  wdl(X)=(32, 0, 0)  elapsed=86.3s
+[cirno-ba3-ttt-H32-s121] DONE train=87.5s eval=0.3s total=87.9s cores~7.2 Y_k3=0.005 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.005,
+ "Y_k4": 0.0,
+ "Delta": -0.005,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 1,
+  "losses": 199,
+  "Y": 0.005,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 99,
+    "Y": 0.01
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 41705302,
+   "O": 41705303
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 41705302,
+   "O": 41705303
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 41705302,
+  "O": 41705303
+ }
+}
+4]
+  [train] update 500/4000  loss=0.0101  wdl(X)=(15, 6, 11)  elapsed=11.9s
+  [train] update 1000/4000  loss=-0.1303  wdl(X)=(27, 3, 2)  elapsed=24.0s
+  [train] update 1500/4000  loss=-0.2247  wdl(X)=(31, 1, 0)  elapsed=35.7s
+  [train] update 2000/4000  loss=-0.1537  wdl(X)=(32, 0, 0)  elapsed=46.7s
+  [train] update 2500/4000  loss=-0.1999  wdl(X)=(32, 0, 0)  elapsed=57.4s
+  [train] update 3000/4000  loss=-0.2737  wdl(X)=(31, 0, 1)  elapsed=67.4s
+  [train] update 3500/4000  los  [train] update 3000/4000  loss=-0.0000  wdl  [train] update 4000/4000  los  [train] update 3500/4000  loss=0.0024  wdl(X)=(24, 5, 3)  elapsed=87.0s
+  [train] update 4000/4000  loss=-0.0108  wdl(X)=(29, 3, 0)  elapsed=98.3s
+[cirno-ba3-ttt-H32-s124] DONE train=99.6s eval=0.4s total=100.0s cores~7.2 Y_k3=0.01 Y_k4=0.0 gate_pass=Fals  [train] update 4000/4000  loss=-0.1872  wdl(X)=(32, 0, 0)  elapsed=85.1s
+[cirno-ba3-ttt-H32-s125] DONE train=86.3s eval=0.3s total=86.6s cores~7.4 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1683544187,
+   "O": 1683544188
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1683544187,
+   "O": 1683544188
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1683544187,
+  "O": 1683544188
+ }
+}
+date 1000/4000  loss=-0.1488  wdl(X)=(32, 0, 0)  elapsed=22.8s
+  [train] update 1500/4000  loss=  [train] update 1000/4000  los  [train] up  [train] update 2000/4000  loss=-  [train] update 1500/4000    [train] upda  [train] update 2500/4000  loss=-  [train] update 2000/4000  l  [train] update 1500/4000  loss=0.0989  wdl(X)  [train] update 2500/4000    [train] update 2000/4000  loss=0.0115  wdl(X)  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=74.9s
+  [train] update 3500/4000  loss=-0.0183  wdl(X)=(2, 30, 0)  elapsed=88.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=101.3s
+[cirno-ba3-ttt-H32-s127] DO  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=98.7s
+[cirno-ba3-ttt-H32-s128] DONE train=  [train] update 4000/4000  loss=-0.0540  wdl(X)=(30, 2, 0)  elapsed=100.1s
+[cirno-ba3-ttt-H32-s129] DONE train=101.5s eval=0.3s total=101.8s cores~7.4 Y_k3=0.235 Y_k4=0.12 gate_pass=False
+{
+ "Y_k3": 0.235,
+ "Y_k4": 0.12,
+ "Delta": -0.11499999999999999,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 47,
+  "losses": 153,
+  "Y": 0.235,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 47,
+    "losses": 53,
+    "Y": 0.47
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2125720426,
+   "O": 2125720427
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 24,
+  "losses": 176,
+  "Y": 0.12,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 24,
+    "losses": 76,
+    "Y": 0.24
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2125720426,
+   "O": 2125720427
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 2125720426,
+  "O": 2125720427
+ }
+}
+  [train] update 500/4000  loss=-0.1695  wdl(  [train] update 2500/4000  los  [train] update 1000/4000  loss=-0.0954  wdl  [train] update 3000/4000  los  [train] update 1500/4000  loss=-0.1632  wdl  [train] update 3500/4000  los  [train] update 2000/4000  loss=-0.0001  wdl  [train] update 4000/4000  los  [train] update 2500/4000  loss=-0.0860  wdl(X)=(32, 0, 0)  elapsed=47.4s    [train] update 3000/4000  loss=0.0375  wdl(X)=(32, 0, 0)  elapsed=55.3s  [train] update 2500/4000  loss=-0.2045  wdl(X)=(32, 0, 0)  elapsed=52.9s
+  [train] update 3000/4000  loss=-0.1177  wdl(X)=(32, 0, 0)  elapsed=63.0s
+  [train] update 3500/4000  loss=-0.0224  wdl(X)=(32, 0, 0)  elapsed=73.1s
+  [train] update 4000/4000  loss=-0.0462  wdl(X)=(32, 0, 0)  elapsed=83.4s
+[cirno-ba3-ttt-H64-s112] DONE train=84.7s eval=0.3s total=85.0s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1747124647,
+   "O": 1747124648
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1747124647,
+   "O": 1747124648
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1747124647,
+  "O": 1747124648
+ }  [train] update 2500/4000  loss=-0.1133  wdl(X)=(32, 0, 0)  elapsed=52.1s
+  [train] update 3000/4000  loss=-0.0853  wdl(X)=(32, 0, 0)  elapsed=61.5s
+  [train] update 3500/4000    [train] update 2000/4000  loss=-0.0141  wdl(X)  [train] update 4000/4000    [train] update 2500/4000  loss=-0.1441  wdl(X)=(32, 0, 0)  elapsed=57.4s
+  [train] update 3000/4000  loss=-0.0770  wdl(X)=(32, 0, 0)  elapsed=68.2s
+  [train] update 3500/4000  loss=-0.1096  wdl(X)=(32, 0, 0)  elapsed=78.4s
+  [train] update 4000/4000  loss=-0.0579  wdl(X)=(32, 0, 0)  elapsed=89.2s
+[cirno-ba3-ttt-H64-s115] DONE trai  [train] update 3000/4000  loss=-0.0672  wdl(X)=(31, 0, 1)  elapsed=73.7s
+  [train] update 3500/4000  loss=-0.0951  wdl(X)=(31, 0, 1)  elapsed=83.6s
+  [train] update 4000/4000  loss=-0.0634  wdl(X)=(32, 0, 0)  elapsed=96.4s
+[cirno-ba3-ttt-H64-s116] DONE trai  [train] update 4000/4000  loss=0.0655  wdl(X)=(32, 0, 0)  elapsed=95.4s
+[cirno-ba3-ttt-H64-s117] DONE train=96.5s eval=0.3s total=96.8s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1260456911,
+   "O": 1260456912
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds":  [train] update 3000/4000  lo  [train] update 1500/4000  loss=-0.2422  wdl(  [train] update 3500/4000  lo  [train] update 2000/4000  loss=-0.2288  wdl(  [train] update 4000/4000  lo  [train] update 2500/4000  lo  [train] update 1000/4000  loss=-0.0388  wdl(  [train] update 3000/4000  lo  [train] update 1500/4000  loss=-0.0180  wdl(  [train] update 3500/4000  loss  [train] update 2000/4000  loss=-0.0883  wd  [train] update 4000/4000  loss  [train] update 2500/4000  loss=0.0325  wdl(X)=(31, 0, 1)  elapsed=63.9s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=76.6s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=90.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=103.1s
+[cirno-ba3-ttt-H64-s120] DONE train=104.3s eval=0.3s total=104.7s cores~7.3 Y_k3=0.35 Y_k4=0.46 gate_pass=True
+{
+ "Y_k3": 0.35,
+ "Y_k4": 0.46,
+ "Delta": 0.11000000000000004,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 70,
+  "losses": 130,
+  "Y": 0.35,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 70,
+    "losses": 30,
+    "Y": 0.7
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1450243401,
+   "O": 1450243402
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 92,
+  "losses": 108,
+  "Y": 0.46,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 92,
+    "losses": 8,
+    "Y": 0.92
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1450243401,
+   "O": 1450243402
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1450243401,
+  "O": 1450243402
+ }
+}
+
+  "n_per_seat": 100  [train] update 3500/4000    [train] update 2000/4000  loss=-0.0215  wdl(X  [train] update 4000/4000  l  [train] update 2500/4000  loss=-0.1306  wdl(X)=(32, 0, 0)  elapsed=59.0s
+  [train] update 3000/4000  loss=-0.0274  wdl(X)=(1, 31, 0)  elapsed=69.  [t  [train] update 3500/4000  loss=-0.0790  wdl(X)=(17, 10, 5)  elapsed=82.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=95.4s
+[cirno-ba3-ttt-H64-s123] DONE train=96.7s eval=0.3s total=97.0s cores~  [train] update 2500/4000  loss=-0.1390  wdl(X)=(32, 0, 0)  elapsed=54.5s
+  [train] update 3000/4000  loss=  [train] update 2500/4000  loss=-0.0012  w  [train] update 3500/4000  loss=  [train] update 3000/4000  loss=-0.1084  w  [train] update 4000/4000  loss=  [train] update 3500/4000  loss=-0.0641  wdl(X)=(29, 3, 0)  elapsed=81.3s
+  [train] update 4000/4000  loss=-0.2462  wdl(X)=(32, 0, 0)  elapsed=90.5s
+[cirno-ba3-ttt-H64-s125] DONE train=91.8s eval=0.3s total=92.1s cores~7.2 Y_k3=0.335 Y_k4=0.445 gate_pass=True
+{
+ "Y_k3": 0.335,
+ "Y_k4": 0.445,
+ "Delta": 0.10999999999999999,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 67,
+  "losses": 133,
+  "Y": 0.335,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 67,
+    "losses": 33,
+    "Y": 0.67
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 205687822,
+   "O": 205687823
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 89,
+  "losses": 111,
+  "Y": 0.445,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 89,
+    "losses": 11,
+    "Y": 0.89
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 205687822,
+   "O": 205687823
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 205687822,
+  "  [train] update 2500/4000  loss=-0.0761  wdl(X)=(32, 0, 0)  elapsed=50.6s
+  [train] update 3000/4000  loss=-0.0642  wdl(X)=(32, 0, 0)  elapsed=61.7s
+  [train] update 3500/4000  loss=-0.0041  wdl(X)=(32, 0, 0)  elapsed=72.5s
+  [train] update 4000/4000  loss=0.0051  wdl(X)=(32, 0, 0)  elapsed=82.7s
+[cirno-ba3-ttt-H64-s127] DONE tr  [train] update 2500/4000  loss=-0.1583  wdl(X)=(31, 0, 1)  elapsed=56.7s
+  [train] update 3000/4000  loss=-0.0197  wdl(X)=(21, 0, 11)  elapsed=67.0s
+  [train] update 3500/4000  loss=0.0193  wdl(X)=(32, 0, 0)  elapsed=78.5s
+  [train] update 4000/4000  loss=-0.0074  wdl(X)=(32, 0, 0)  elapsed=88.0s
+[cirno-ba3-ttt-H64-s128] DONE train=89.2s eval=0.3s total=89.5s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1702576374,
+   "O": 1702576375
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1702576374,
+   "O": 1702576375
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1702576374,
+  "O": 1702576375
+ }
+}
+ loss=-0.0639  wdl(X)=(32, 0, 0)  elapsed=79.2s
+[cirno-ba3-ttt-H64-s129] DONE tr  [train] update 4000/4000    [train] update 2000/4000  loss=0.1295  wdl(X)=(32, 0, 0)  elapsed=41.1s
+  [train] update 2500/4000  loss=0.0603  wdl(X)=(32, 0, 0)  elapsed=49.1s
+  [train] update 3000/4000  loss=0.0361  wdl(X)=(32, 0, 0)  elapsed=57.3s
+  [train] update 3500/4000  loss=0.0828  wdl(X)=(32, 0, 0)  elapsed=65.4s
+  [train] update 4000/4000  loss=0.0433  wdl(X)=(32, 0, 0)  elapsed=73.6s
+[cirno-ba3-ttt-H128-s111] DONE train=74.9s eval=0.4s total=75.3s cores~7.2 Y_k3=0.01 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.01,
+ "Y_k4": 0.0,
+ "Delta": -0.01,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 2,
+  "losses": 198,
+  "Y": 0.01,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 2,
+    "losses": 98,
+    "Y": 0.02
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 217442107,
+   "O": 217442108
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 217442107,
+   "O": 217442108
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 217442107,
+  "O": 217442108
+ }
+}
+=33.9s   [train] update 2000/4000  loss=-0.0025  wdl(X)=(32, 0, 0)  elapsed=44.5s   [train] update 2500/4000  loss=-0.0795  wdl(X)=(32, 0, 0)  elapsed=56.4s   [train] update 3000/4000  loss=0.0162  wdl(X)=(32, 0, 0)  elapsed=70.6s
+  [train] update 3500/4000  loss=-0.0593  wdl(X)=(32, 0, 0)  elapsed=82.6s
+  [train] update 4000/4000  loss=-0.1944  wdl(X)=(26, 0, 6)  elapsed=93.9s
+[cirno-ba3-ttt-H128-s112] DONE train=95.1s eval=0.3s total=95.4s cores~7.2 Y_k3=0.12 Y_k4=0.03 gate_pass=False
+{
+ "Y_k3": 0.12,
+ "Y_k4": 0.03,
+ "Delta": -0.09,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  [train] update 3000/4000  loss=-0.0015  wdl(X)=(32, 0, 0)  elapsed=59.8s
+  [train] update 3500/4000  loss=-0.0369  wdl(X)=(32, 0, 0)  elapsed=68.7s
+  [train] update 4000/4000  loss=-0.0028  wdl(X)=(32, 0, 0)  elapsed=79.6s
+[cirno-ba3-ttt-H128-s115] DONE train=80.9s eval=0.3s total=81.2s cores~7.2 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1524149212,
+   "O": 1524149213
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1524149212,
+   "O": 1524149213
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1524149212,
+  "O": 1524149213  [train] update 2000/4000  loss=-0.0987  wdl(X)=(31, 1, 0)  elapsed=53.6s
+  [train] update 2500/4000  loss=0.0286  wdl(X)=(32, 0, 0)  elapsed=65.6s
+  [train] update 3000/4000  loss=0.0237  wdl(X)=(32, 0, 0)  elapsed=75.2s
+  [train] update 3500/4000  loss=-0.0416  wdl(X)=(31, 1, 0)  elapsed=86.2s
+  [train] update 4000/4000  loss=-0.0283  wdl(X)=(1, 31, 0)  elapsed=99.7s
+[cirno-ba3-ttt-H128-s116] DONE tr  [train] update 4000/4000  loss=0.0007  wdl(X)=(32, 0, 0)  elapsed=92.1s
+[cirno-ba3-ttt-H128-s117] DONE trai  [train] update 4000/4000  loss=-0.0399  wdl(X)=(32, 0, 0)  elapsed=87.5s
+[cirno-ba3-ttt-H128-s118]   [train] update 3500/4000  loss=0.0719  wdl(X)=(32, 0, 0)  elapsed=64.6s
+  [train] update 4000/4000  loss=-0.0668  wdl(X)=(32, 0, 0)  elapsed=74.7s
+[cirno-ba3-ttt-H128-s119] DONE train=76.0s eval=0.3s total=76.3s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1550543636,
+   "O": 1550543637
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+   [train] update 1000/4000  loss=-0.0818  wdl(X)=(32, 0, 0)  elapsed=22.7s
+  [train] update 1500/4000  loss=-0.1779  wdl(X)=(31, 1, 0)  elapsed=34.2s
+  [train] update 2000/4000  loss=-0.0718  wdl(X)=(32, 0, 0)  elapsed=46.7s
+  [train] update 2500/4000  loss=-0.0366  wdl(X)=(31, 0, 1)  elapsed=57.4s
+  [train] update 3000/4000  loss=0.0372  wdl(X)=(32, 0, 0)  elapsed=69.0s
+  [train] update 3500/4000  loss=-0.0695  wdl(X)=(32, 0, 0)  elapsed=80.3s
+  [train] update 4000/4000  loss=0.0001  wdl(X)=(32, 0, 0)  elapsed=90.7s
+[cirno-ba3-ttt-H128-s120] DONE tr  [train] update 4000/4000  loss=-0.0006  wdl(X)=(32, 0, 0)  elapsed=86.8s
+[cirno-ba3-ttt-H128-s121] DONE train=88.1s   [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=89.8s
+[cirno-ba3-ttt  [train] update 3500/4000  loss=0.0011  wdl(X)=(2, 30, 0)  elapsed=79.2s
+  [train] update 4000/4000  loss=-0.1269  wdl(X)=(2, 2, 28)  elapsed=91.3s
+[cirno-ba3-ttt-H128-s123] DONE train=92.6s eval=0.3s total=92.9s cores~7.2 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 99,
+    "Y": 0.01
+   },
+   "O": {
+    "wins": 0,
+    "draws": 99,
+    "losses": 1,
+    "Y": 0.99
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 343420436,
+   "O": 343420437
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 343420436,
+   "O": 34342043  [train] update 1000/4000  loss=-0.0206  wdl(X)=(32, 0, 0)  elapsed=27.0s
+  [train] update 1500/4000  loss=0.0029  wdl(X)=(30, 0, 2)  elapsed=39.3s
+  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=49.1s
+  [train] update 2500/4000  loss=-0.1060  wdl(X)=(32, 0, 0)  elapsed=60.1s
+  [train] update 3000/4000  loss=-0.0882  wdl(X)=(5, 0, 27)  elapsed=70.8s
+  [train] update 3500/4000  loss=-0.0046  wdl(X)=(32, 0, 0)  elapsed=81.6s
+  [train] update 4000/4000  loss=0.0002  wdl(X)=(32, 0, 0)  elapsed=92.3s
+[cirno-ba3-ttt-H128-s124] DONE train=93.6s eval=0.3s total=93.9s cores~7.4 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+   [train] update 3500/4000  loss=-0.0549  wdl(X)=(32, 0, 0)  elapsed=74.3s
+  [train] update 4000/4000  loss=-0.0008  wdl(X)=(32, 0, 0)  elapsed=82.3s
+[cirno-ba3-ttt-H128-s127] DONE train=83.6s eval=0.3s total=83.9s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1972036523,
+   "O": 1972036524
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1972036523,
+   "O": 1972036524
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1972036523,
+  [train] update 1500/4000  loss=-0.1517  wdl(X)=(32, 0, 0)  elapsed=32.2s
+  [train] update 2000/4000  loss=-0.0005  wdl(X)=(32, 0, 0)  elapsed=42.1s
+  [train] update 2500/4000  loss=-0.0005  wdl(X)=(32, 0, 0)  elapsed=50.3s
+  [train] update 3000/4000  loss=-0.0005  wdl(X)=(32, 0, 0)  elapsed=58.9s
+   [train] update 2000/4000  loss=-0.0734  wdl(X)=(32, 0, 0)  elapsed=53.  [   [train] update 2500/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=62.5  [  [train] update 3000/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=72.1  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=74.8s
+  [train] update 3000/4000  loss=-0.0630  wdl(X)=(32, 0, 0)  elapsed=89.5s
+  [train] update 3500/4000  loss=-0.0139  wdl(X)=(2, 1, 29)  elapsed=102.3s
+  [train] update 4000/4000  loss=-0.0001  wdl(X)=(1, 31, 0)  elapsed=116.4s
+[cirno-ba3-ttt-H256-s111] DONE train=117.7s eval=0.4s total=118.1s cores~7.3 Y_k3=0.435 Y_k4=0.495 gate_pass=True
+{
+ "Y_k3": 0.435,
+ "Y_k4": 0.495,
+ "Delta": 0.06,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 87,
+  "losses": 113,
+  "Y": 0.435,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 87,
+    "losses": 13,
+    "Y": 0.87
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1025100593,
+   "O": 1025100594
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 99,
+  "losses": 101,
+  "Y": 0.495,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 99,
+    "losses": 1,
+    "Y": 0.99
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1025100593,
+   "O": 1025100594
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1025100593,
+  "O": 1025100594
+ }
+}
+500/4000  loss=0.0002  wdl(X)=(32, 0, 0)  elapsed=41.5s
+  [train] update 2000/4000  loss=-0.0000  wdl(X)=(32, 0, 0)  elapsed=51.4s
+  [train] update 2500/4000  loss=0.0001  wdl(X)=(32, 0, 0)  elapsed=60.4s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 0, 32)  elapsed=72.1s
+  [train] update 3500/4000  loss=0.0229  wdl(X)=(1, 31, 0)  elapsed=86.6s
+  [train] update 4000/4000  loss=-0.1143  wdl(X)=(0, 0, 32)  elapsed=99.2s
+[cirno-ba3-ttt-H256-s113] DONE train=100.4s eval=0.3s total=100.8s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=Fa  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=70.3s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=84.5s
+  [train] update 4000/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=99.7s
+[cirno-ba3-ttt-H256-s114] DON  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=63.7s
+  [train] update 3500/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=72.8s
+  [train] update 4000/4000  loss=-0.0002  wdl(X)=(32, 0, 0)  elapsed=82.0s
+[cirno-ba3-ttt-H256-s115] DONE train=83.3s eval=0.4s total=83.7s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2126325210,
+   "O": 2126325211
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.  [train] update 2000/4000  loss=-0.0314    [train] update 3000/4000  loss=0  [train] update 2500/4000  loss=-0.0000   [train] update 3500/4000  loss=-0  [train] update 3000/4000  loss=-0.0000   [train] update 4000/4000  loss=-0  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=94.2s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=109.5s
+[cirno-ba3-ttt-H256-s117] DONE train=110.7s eval=0.3s total=111.1s cores~7.3 Y_k3=0.47 Y_k4=0.5 gate_p  [train] update 3500/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=85.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(32, 0, 0)  elapsed=97.6s
+[cirno-  [train] update 3000/4000  loss=0.0264  wdl(X)=(32, 0, 0)  elapsed=79.1s
+  [train] update 3500/4000  loss=0.0003  wdl(X)=(32, 0, 0)  elapsed=90.5s
+  [train] update 4000/4000  loss=-0.0008  wdl(X)=(32, 0, 0)  elapsed=104.3s
+[cirno-ba3-ttt-H256-s119] DONE train=105.5s eval=0.3s total=105.9s cores~7.4 Y_k3=0.155 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.155,
+ "Y_k4": 0.0,
+ "Delta": -0.155,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 31,
+  "losses": 169,
+  "Y": 0.155,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 31,
+    "losses": 69,
+    "Y": 0.31
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2020265357,
+   "O": 2020265358
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2020265357,
+   "O": 2020265358  [train] update 2000/4000  loss=-0.0007  wdl(X)=(32, 0, 0)  elapsed=53.5s
+  [train] update 2500/4000  loss=0.0286  wdl(X)=(32, 0, 0)  elapsed=67.4s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=82.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=97.2s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=112.6s
+[cirno-ba3-ttt-H256-s121] DONE train=113.9s eval=0.3s total=114.2s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Del  [train] update 4000/4000  loss=-0.0000  wdl(X)=(32, 0, 0)  elapsed=102.5s
+[cirno-ba3-ttt-H256-s122] DONE train=103.7s eval=0.  [train] update 3500/4000  loss=0.0050  wdl(X)=(32, 0, 0)  elapsed=82.2s
+  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=93.2s
+[cirno-ba3-ttt-H256-s123] DONE train=94.4s eval=0.4s total=94.8s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2135461126,
+   "O": 2135461127
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2135461126,
+   "O": 2135461127
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 2135461126,
+  "O": 2  [train] update 1000/4000  loss=-0.0866  wdl(  [train] update 4000/4000  lo  [train] update 1500/4000  loss=0.0277  wdl(X)=(32, 0, 0)  elapsed=42.2s
+  [train] update 2000/4000  loss=0.0265  wdl(X)=(3, 29, 0)  elapsed=54.9s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=69.4s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=85.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=100.9s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=116.3s
+[cirno-ba3-ttt-H256-s125] DONE   [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=112.5s
+[cirno-ba3-ttt-H256-s126] DONE train=113  [train] update 4000/4000  loss=-0.0003  wdl(X)=(32, 0, 0)  elapsed=99.6s
+[cirno-ba3-ttt-H256-s127] DONE train=100.8s eval=0.3s total=101.1s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1451546595,
+   "O": 1451546596
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1451546595,
+   "O": 1451546596
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1451546595,
+  "O": 1451546596
+ }
+}
+elapsed=70.3s
+  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=79.3s
+[cirno-ba3-ttt-H256-s128] DONE train=80.6s eval=0.3s total=80.9s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1294014781,
+   "O": 1294014782
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1294014781,
+   "O": 1294014782
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1294014781,
+  "O": 1294014782
+ }
+}
+[cirno-ba3-c4-H32-s110] device=cpu threads=8 torch=2.14.0+cpu updates=4000 games/update=32 k_eval=[3, 4]
+  [train] update 500/4000  loss=-0.0709  wdl(X)=(5, 18, 9)  elapsed=22.1s
+  [train] update 1000/4000  loss=-0.0380  wdl(X)=(13, 15, 4)  elapsed=45.0s
+  [train] update 1500/4000  loss=-0.0504  wdl(X)=(1, 14, 17)  elapsed=68.3s
+  [train] update 2000/4000  loss=-0.0016  wdl(X)=(9, 18, 5)  elapsed=90.7s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=113.4s
+  [train] update 3000/4000  loss=-0.0413  wdl(X)=(3, 27, 2)  elapsed=136.5s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=159.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=182.0s
+[cirno-ba3-c4-H32-s110] DONE t  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=178.9s
+[cirno-ba3-c4-H32-s111] DONE  [train] update 4000/4000  loss=-0.0076  wdl(X)=(0, 31, 1)  elapsed=181.2s
+[cirno-ba3-c4-H32-s112] DONE train=182.5s eval=2.2s total=184.7s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2101919186,
+   "O": 2101919187
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2101919186,
+   "O": 2101919187
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 2101919186,
+  "O": 2101919187
+ }
+}
+6  wdl(X)=(12, 15, 5)  elapsed=45.3s
+  [train] update 1500/4000  loss=-0.0153  wdl(X)=(3, 28, 1)  elapsed=67.9s
+  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=90.7s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=112.9s
+  [train] update 3000/4000  loss=0.0060  wdl(X)=(0, 31, 1)  elapsed=135.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=158.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=181.1s
+[cirno-ba3-c4-H32-s113] D  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=91.2s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=114.1s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=137.9s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=160.8s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=184.0s
+[cirno-ba3-c4-H32-s114] DONE tr  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=181.7s
+[cirno-ba3-c4-H32-s115] D  [train] update 4000/4000  loss=-0.0116  wdl(X)=(1, 30, 1)  elapsed=182.6s
+[cirno-ba3-c4-H32-s116] DONE train=183.8s eval=2.3s total=186.2s cores~7.2 Y_k3=0.405 Y_k4=0.48 gate_pass=True
+{
+ "Y_k3": 0.405,
+ "Y_k4": 0.48,
+ "Delta": 0.07499999999999996,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 81,
+  "losses": 119,
+  "Y": 0.405,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 81,
+    "losses": 19,
+    "Y": 0.81
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1082915674,
+   "O": 1082915675
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 96,
+  "losses": 104,
+  "Y": 0.48,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 96,
+    "losses": 4,
+    "Y": 0.96
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=137.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=160.3s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=183.7s
+[cirno-ba3-c4-H32-s117] DON  [train] update 2000/4000  loss=0.0633  wdl(X)=(18, 8, 6)  elapsed=90.6s
+  [train] update 2500/4000  loss=-0.0136  wdl(X)=(4, 26, 2)  elapsed=113.2s
+  [train] update 3000/4000  loss=-0.0333  wdl(X)=(3, 10, 19)  elapsed=136.0s
+  [train] update 3500/4000  loss=-0.0309  wdl(X)=(1, 6, 25)  elapsed=159.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=181.9s
+[cirno-ba3-c4-H32-s118] DONE train=183.3s eval=2.3s total=185.5s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{[cirno-ba3-c4-H32-s119] DONE  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=182.1s
+[cirno-ba3-c4-H32-s120] DONE train=183.3s eval=2.4s total=185.7s cores~7.3 Y_k3=0.975 Y_k4=1.0 gate_pass=True
+{
+ "Y_k3": 0.975,
+ "Y_k4": 1.0,
+ "Delta": 0.025000000000000022,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 195,
+  "losses": 5,
+  "Y": 0.975,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 98,
+    "losses": 2,
+    "Y": 0.98
+   },
+   "O": {
+    "wins": 0,
+    "draws": 97,
+    "losses": 3,
+    "Y": 0.97
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1475645932,
+   "O": 1475645933
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 200,
+  "losses": 0,
+  "Y": 1.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   }
+  },
+  "tau": 1.0,
+  "seed  [train] update 3000/4000  loss=0.0037  wdl(X)=(1, 31, 0)  elapsed=135.7s
+  [train] update 3500/4000  loss=-0.0006  wdl(X)=(0, 31, 1)  elapsed=158.6s
+  [train] update 4000/4000  loss=-0.0157  wdl(X)=(1, 28, 3)  elapsed=180.6s
+[cirno-ba3-c4-H32-s121] DON  [train] update 2000/4000  loss=-0.0114  wdl(X)=(0, 26, 6)  elapsed=90.7s
+  [train] update 2500/4000  loss=0.0151  wdl(X)=(23, 4, 5)  elapsed=110.2s
+  [train] update 3000/4000  loss=0.0321  wdl(X)=(32, 0, 0)  elapsed=125.7s
+  [train] update 3500/4000  loss=0.0  [train] update 3000/4000  loss=-0.0829  [train] update 4000/4000  loss=0.00  [train] update 3500/4000  loss=-0.0166  wdl(X)=(0, 0, 32)  elapsed=156.0s
+  [train] update 4000/4000  loss=-0.0143  wdl(X)=(1, 31, 0)  elapsed=179.1s
+[cirno-ba3-c4-H32-s123] DONE train=180.4s eval=2.4s total=182.8s cores~7.4 Y_k3=0.495 Y_k4=0.5 gate_pass=T[cirno-ba3-c4-H32-s124] DONE train=173.6s eval=2.2s total=175.7s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 212626696,
+   "O": 212626697
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100  [train] update 2500/4000  loss=-0.0463  wdl(X)=(9, 21, 2)  elapsed=113.5s
+  [train] update 3000/4000  loss=-0.0084  wdl(X)=(3, 29, 0)  elapsed=136.4s
+  [train] update 3500/4000  loss=0.0000  wdl(X)=(1, 31, 0)  elapsed=158.8s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=181.9s
+[cirno-ba3-c4-H32-s125] DONE train=183.1s eval=2.3s total=185.4s cores~7.2 Y_k3=0.08 Y_k4=0.015 gate  [train] update 2500/4000  loss=-0.0157  wdl(X)=(1, 30, 1)  elapsed=113.3s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=136.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=159.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=181.7s
+[cirno-ba3-c4-H32-s126] DONE train=183.   [train] update 3500/4000  loss=0.0079  wdl(X)=(0, 31, 1)  elapsed=159.5s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=182.0s
+[cirno-ba3-c4-H32-s127] DONE train=183.1s eval=2.4s total=185.5s cores~7.4 Y_k3=0.06 Y_k4=0.005 gate_pass=False
+{
+ "Y_k3": 0.06,
+ "Y_k4": 0.005,
+ "Delta": -0.055,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 12,
+  "losses": 188,
+  "Y": 0.06,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 3,
+    "losses": 97,
+    "Y": 0.03
+   },
+   "O": {
+    "wins": 0,
+    "draws": 9,
+    "losses": 91,
+    "Y": 0.09
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1724298321,
+   "O": 1724298322
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 1,
+  "losses": 199,
+  "Y": 0.005,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 9  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=113.2s
+  [train] update 3000/4000  loss=-0.0100  wdl(X)=(1, 31, 0)  elapsed=137.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=161.5s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=184.2s
+[cirno-ba3-c4-H32-s129] DONE train=185.6s eval=2.5s total=188.1s cores~7.3 Y_k3=0.345 Y_k4=0.385 gate_pass=False
+{
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=118.0s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=142.1s
+  [train] update 3500/4000  loss=0.0005  wdl(X)=(32, 0, 0)  elapsed=164.8s
+  [train] update 4000/4000  loss=-0.0014  wdl(X)=(32, 0, 0)  elapsed=187.1s
+[cirno-ba3-c4-H64-s110] DONE train=188.3s eval=2.3s total=190.6s cores~7.1 Y_k3=0.4 Y_k4=0.285 gate_pas  [train] update 4000/4000  loss=-0.0139  wdl(X)=(4, 25, 3)  elapsed=181.3s
+[cirno-ba3-c4-H64-s111] DONE t  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=187.4s
+[cirno-ba3-c4-H64-s112] DONE train=188.7s eval=2.4s total=191.0s cores~7.2 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1135534487,
+   "O": 1135534488
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=113.9s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=137.7s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=161.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=184.5s
+[cirno-ba3-c4-H64-s113] DONE train=185.7s eval=2.5s total=188.2s cores~7.2 Y_k3=0.52 Y_k4=0.8 gate_pass=Tr  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=115.9s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=138.9s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=163.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=186.1s
+[cirno-ba3-c4-H64-s114] DONE train=187.3s eval=2.4s total=189.7s cores~7.2 Y_k3=0.475 Y_k4=0.06 g  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=185.1s
+[cirno-ba3-c4-H64-s115] DON  [train] update 4000/4000  loss=0.0041  wdl(X)=(30, 0, 2)  elapsed=182.7s
+[cirno-ba3-c4-H64-s116] DONE train=184.0s eval=2.1s total=186.1s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 865616113,
+   "O": 865616114
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+  [train] update 2500/4000  loss=-0.0215  wdl(X)=(1, 31, 0)  elapsed=115.2s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=139.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=162.2s
+  [train] update 4000/4000  loss=-0.0287  wdl(X)=(0, 28, 4)  elapsed=185.5s
+[cirno-ba3-c4-H64-s117] DONE train=186.7s eval=2.2s total=188.9s cores~7.3 Y_k3=0.445 Y_k4=0.35 gate_pass=True
+  [train] update 2500/4000  loss=0.0110  wdl(X)=(2, 30, 0)  elapsed=112.1s
+  [train] update 3000/4000  loss=0.0126  wdl(X)=(3, 29, 0)  elapsed=134.8s
+  [train] update 3500/4000  loss=-0.0083  wdl(X)=(2, 29, 1)  elapsed=158.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=180.5s
+[cirno-ba3-c4-H64-s118] DONE train=181.7s eval=2.2s total=183.9s cores~7.2 Y_k3=0.77 Y_k4=0.395 g  [train] update 4000/4000  loss=-0.0140  wdl(X)=(0, 31, 1)  elapsed=178.7s
+[cirno-ba3-c4-H64-s119] DONE tra  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=176.9s
+[cirno-ba3-c4-H64-s120] DONE train=178.0s eval=2.3s total=180.3s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 2130634782,
+   "O": 2130634783
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0  [train] update 2500/4000  loss=0.0244  wdl(X)=(32, 0, 0)  elapsed=110.3s
+  [train] update 3000/4000  loss=0.0699  wdl(X)=(32, 0, 0)  elapsed=130.1s
+  [train] update 3500/4000  loss=0.0039  wdl(X)=(32, 0, 0)  elapsed=145.5s
+  [train] update 4000/4000  loss=0.1355  wdl(X)=(32, 0, 0)  elapsed=163.5s
+[cirno-ba3-c4-H64-s  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=92.2s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=115.3s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=139.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=162.3s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=185.7s
+[cirno-ba3-c4-H64-s122] DONE train=186.8s eval=2.3s total=189.1s cores~7.2 Y_k3=0.045   [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=185.7s
+[cirno-ba3-c4-H64-s123] DONE trai  [train] update 4000/4000  loss=0.0163  wdl(X)=(1, 31, 0)  elapsed=186.2s
+[cirno-ba3-c4-H64-s124] DONE train=187.3s eval=2.2s total=189.5s cores~7.3 Y_k3=0.415 Y_k4=0.435 gate_pass=True
+{
+ "Y_k3": 0.415,
+ "Y_k4": 0.435,
+ "Delta": 0.020000000000000018,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 83,
+  "losses": 117,
+  "Y": 0.415,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 83,
+    "losses": 17,
+    "Y": 0.83
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1107497676,
+   "O": 1107497677
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 87,
+  "losses": 113,
+  "Y": 0.435,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 87,
+    "losses": 13,
+    "Y": 0.87
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "lo  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=138.6s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=162.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=184.8s
+[cirno-ba3-c4-H64-s125] DONE train  [train] update 2000/4000  loss=-0.0206  wdl(X)=(1, 31, 0)  elapsed=93.6s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=117.2s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=141.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=164.9s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=188.1s
+[cirno-ba3-c4-H64-s126] DONE train=189.3s eval=2.5s t  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=184.5s
+[cirno-ba3-c4-H64-s127] DONE train=185.7s eval=2.2s total=187.9s co  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=186.3s
+[cirno-ba3-c4-H64-s128] DONE train=187.6s eval=2.5s total=190.1s cores~7.2 Y_k3=0.725 Y_k4=0.505 gate_pass=True
+{
+ "Y_k3": 0.725,
+ "Y_k4": 0.505,
+ "Delta": -0.21999999999999997,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 145,
+  "losses": 55,
+  "Y": 0.725,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 92,
+    "losses": 8,
+    "Y": 0.92
+   },
+   "O": {
+    "wins": 0,
+    "draws": 53,
+    "losses": 47,
+    "Y": 0.53
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 690001343,
+   "O": 690001344
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 101,
+  "losses": 99,
+  "Y": 0.505,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 97,
+    "losses": 3,
+    "Y": 0.97
+   },
+   "O": {
+    "wins": 0,
+    "draws": 4,
+    "loss  [train] update 3000/4000  loss=-0.0612  wdl(X)=(2, 6, 24)  elapsed=138.0s
+  [train] update 3500/4000  loss=-0.0610  wdl(X)=(0, 0, 32)  elapsed=159.0s
+  [train] update 4000/4000  loss=-0.0818  wdl(X)=(1, 3, 28)  elapsed=180.0s
+[cirno-ba3-c4-H64-s129] DO  [train] update 2000/4000  loss=-0.0277  wdl(X)=(32, 0, 0)  elapsed=89.5s
+  [train] update 2500/4000  lo  [train] update 2000/4000  loss=0.0318  wdl(X)  [train] update 3000/4000  loss=-0.0003  wdl(X)=(32, 0, 0)  elapsed=129.7s
+  [train] update 3500/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=149.7s
+  [train] update 4000/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=169.3s
+[cirno-ba3-c4-H128-s110]   [train] update 4000/4000  loss=-0.0376  wdl(X)=(15, 0, 17)  elapsed=163.7s
+[cirno-ba3-c4-H128-s111] DONE train=165.0s eval=2.2s total=167.2s cores~7.4 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass"[cirno-ba3-c4-H128-s112] DONE train=156.1s eval=2.3s total=158.4s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1978066988,
+   "O": 1978066989
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   [train] update 2500/4000  loss=0.0018  wdl(X)=(32, 0, 0)  elapsed=112.3s
+  [train] update 3000/4000  loss=-0.0042  wdl(X)=(2, 30, 0)  elapsed=132.6s
+  [train] update 3500/4000  loss=-0.0001  wdl(X)=(32, 0, 0)  elapsed=154.5s
+  [train] update 4000/4000  loss=0.0011  wdl(X)=(32, 0, 0)  elapsed=174.8s
+[cirno-ba3-  [train] update 2000/4000  loss=-0.0300  wdl(X)=(1, 31, 0)  elapsed=97.5s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=121.9s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=146.5s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=171.3s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=195.6s
+[cirno-ba3-c4-H128-s114] DONE train=196.8s eval=2.4s total=199.2s cores~7.2 Y_k3=1.0 Y_k4=1.0 gate_pas[cirno-ba3-c4-H128-s115] DONE train=188.9s eval=2.3s total=191.2s cores~7.2 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass": tru[cirno-ba3-c4-H128-s116] DONE train=188.6s eval=2.1s total=190.7s cores~7.3 Y_k3=0.115 Y_k4=0.405 gate_pass=False
+{
+ "Y_k3": 0.115,
+ "Y_k4": 0.405,
+ "Delta": 0.29000000000000004,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 23,
+  "losses": 177,
+  "Y": 0.115,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 23,
+    "losses": 77,
+    "Y": 0.23
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 204808108,
+   "O": 204808109
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 81,
+  "losses": 119,
+  "Y": 0.405,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=121.9s
+  [train] update 3000/4000  loss=0.0503  wdl(X)=(6, 26, 0)  elapsed=146.4s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=171.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=196.3s
+[cirno-ba3-c4-H128-s117] DO  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=101.3s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=127.5s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=152.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=177.7s
+  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=201.1s
+[cirno-ba3-c4-H128-s118] DONE train=202.2s eval=2.2s total=204.4s cores~7.1 Y_k3=0.555 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.555,
+ "Y_k4": 0.5,
+ "Delta": -0.05500000000000005,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 111,
+  "losses": 89,
+  "Y": 0.555,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 11,
+    "losses": 89,
+    "Y": 0.11
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1506256676,
+   "O": 1506256677
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1506256676,
+   "O": 1506256677
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 1506256676,
+  "O": 15062566  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=123.7s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=148.7s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=174.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=199.2s
+[cirno-ba3-c4-H128-s121] DONE train=200.5s eval=2.2s total=202.7s cores~7.1 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+  [train] update 2000/4000  loss=-0.0005  wdl(X)=(32, 0, 0)  elapsed=97.1s
+  [train] update 2500/4000  loss=-0.0137  wdl(X)=(32, 0, 0)  elapsed=120.9s
+  [train] update 3000/4000  loss=-0.0167  wdl(X)=(0, 0, 32)  elapsed=142.6s
+  [train] update 3500/4000  loss=-0.0015  wdl(X)=(0, 0, 32)  elapsed=164.3s
+  [train] update 4000/4000  loss=-0.0219  wdl(X)=(0, 0, 32)  elapsed=186.4s
+[cirno-ba3-c4-H128-s122] DONE train=187.8s eval=2.2s total=190.0s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3"  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=191.9s
+[cirno-ba3-c4-H128-s123] DONE t  [train] update 4000/4000  loss=-0.0024  wdl(X)=(0, 0, 32)  elapsed=196.7s
+[cirno-ba3-c4-H128-s124] DONE train=198.1s eval=2.4s total=200.4s cores~7.3 Y_k3=0.015 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.015,
+ "Y_k4": 0.0,
+ "Delta": -0.015,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 3,
+  "losses": 197,
+  "Y": 0.015,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 99,
+    "Y": 0.01
+   },
+   "O": {
+    "wins": 0,
+    "draws": 2,
+    "losses": 98,
+    "Y": 0.02
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 695023600,
+   "O": 695023601
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "dra  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=122.8s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=148.5s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=173.3s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=198.3s
+[cirno-ba3-c4-H128-s125] DONE train=199.5s eval=2.4s total=201.9s cores~7.2 Y_k3=0.44 Y_k4=0.49 gate_pass=True
+{
+ "Y_k3": 0.44,
+ "Y_k4": 0.49,
+ "Delta": 0.04999999999999999,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 88,
+  "losses": 112,
+  "Y": 0.44,
+  "seat_wdl": {
+   "X": {
+    "win  [train] update 20  [train] update 3500/4000  loss=-0.0303  wdl(X)=(32, 0,   [train] update 250  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=149.1s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=176.9s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=202.3s
+[cirno-ba3-c4-H128-s127] DONE  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=197.6s
+[cirno-ba3-c4-H128-s128] DONE train=198.9s eval=2.5s total=201.4s cores~7.4 Y_k3=0.08 Y_k4=0.015 gate_pass=False
+{
+ "Y_k3": 0.08,
+ "Y_k4": 0.015,
+ "Delta": -0.065,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 16,
+  "losses": 184,
+  "Y": 0.08,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 16,
+    "losses": 84,
+    "Y": 0.16
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 190893765,
+   "O": 190893766
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 3,
+  "  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=114.6s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=140.5s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=166.4s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=192.0s
+[cirno-ba3-c4-H128-s129] DONE train=193.2s eval=2.4s total=195.6s cores~7.3 Y_k3=0.5 Y_k4=0.5 gate_pass=True
+{
+ "Y_k3": 0.5,
+ "Y_k4": 0.5,
+ "Delta": 0.0,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 100,
+  "losses": 100,
+  "Y": 0.5,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws":   [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 0, 32)  elapsed=160.3s
+  [train] update 4000/4000  loss=-0.0144  wdl(X)=(0, 31, 1)  elapsed=185.1s
+[cirno-ba3-c4-H256-s110] D  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=132.6s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=159.7s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=187.0s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=213.8s
+[cirno-ba3-c4-H256-s111] DONE train=215.1s eval=2.6s total=217.7s cores~7.4 Y_k3=1.0 Y_k4=1.0 gate_pass=True
+{
+ "Y_k3": 1.0,
+ "Y_k4": 1.0,
+ "Delta": 0.0,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 200,
+  "losses": 0,
+  "Y": 1.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 100,
+    "losses": 0,
+    "Y": 1.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 229997171,
+   "O": 229997172
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 200,
+  "losses": 0,
+  "Y": 1.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+     [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=141.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=169.2s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=197.2s
+[cirno-ba3-c4-H256-s113] DONE train=198.5s eval=2.5s total=201.0s cores~7.2 Y_k3=0.87 Y_k4=0.955 gate_pass=True
+{
+ "Y_k3": 0.87,
+ "Y_k4": 0.955,
+ "Delta": 0.08499999999999996,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 174,
+  "losses": 26,
+  "Y": 0.87,
+  "seat_wdl": {
+   "X": {
+    [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=190.3s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=218.1s
+[cirno-ba3-c4-H256-s114] DONE train=219.3s eval=2.2s total=221.5s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 2  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=136.9s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=164.7s
+  [train] update 3500/4000  loss=0.0001  wdl(X)=(32, 0, 0)  elapsed=191.2s
+  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=214.2s
+[cirno-ba3-c4-H256-s116] DONE train=215.5s eval=2.6s total=218.0s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 181  [train] update 3000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=147.0s
+  [train] update 3500/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=163.0s
+  [train] update 4000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=179.0s
+[cirno-ba3-c4-H256-s117] DONE train=180.3s eval=2.5s total=182.8s cores~7.3 Y_k3=0.03 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.03,
+ "  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=135.3s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=162.8s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=189.9s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=217.2s
+[cirno-ba3-c4-H256-s118] DONE train=218.5s eval=2.4s total=220.9s cores~7.3 Y_k3=0.99 Y_k4=1.0 gate_pass=True
+{
+ "Y_k3": 0.99,
+ "Y_k4": 1.0,
+ "Delta": 0.010000000000000009,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 198,
+  "losses": 2,
+  "Y": 0.99,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 98,
+    "losses": 2,  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=219.7s
+[cirno-ba3-c4-H256-s119] DONE train=221.0s eval=2.4s total=223.4s cores~7.3 Y_k3=0.0 Y_k4=0.0 gate_p  [train] update 3000/4000  loss=-0.0002  wdl(X)=(0, 0, 32)  elapsed=148.4s
+  [train] update 3500/4000  loss=-0.0264  wdl(X)=(32, 0, 0)  elapsed=174.4s
+  [train] update 4000/4000  loss=-0.0001  wdl(X)=(0, 0, 32)  elapsed=198.9s
+[cirno-ba3-c4-H256-s120] DONE train=200.3s eval=2.3s total=202.6s cores~7.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 568535270,  [train] update 1500/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=79.9s
+  [train] update 2000/4000  loss=0.0000  wdl(X)=(32, 0, 0)  elapsed=106.6s
+  [train] update 2500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=133.2s
+  [train] update 3000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=161.2s
+  [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=188.2s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=224.0s
+[cirno-ba3-c4-H256-s122] DONE train=225.3s eval=2.7s total=228.1s cores~7.1 Y_k3=0.78 Y_k4=0.545 gate_pass=True
+{
+ "Y_k3": 0.78,
+ "Y_k4": 0.545,
+ "Delta": -0.235,
+ "gate_pass": true,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 156,
+  "losses": 44,
+  "Y": 0.78,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 100,
+      [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=241.1s
+[cirno-ba3-c4-H256-s123] DONE train=242.3s eval=3.0s total=245.3s cores~6.5 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 1285275742,
+   "O": 1285275743
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=261.9s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=331.0s
+[cirno-ba3-c4-H256-s124] DONE  [train] update 4000/4000  loss=-0.0002  wdl(X)=(0, 0, 32)  elapsed=339.7s
+[cirno-ba3-c4-H256-s125] DON  [train] update 1500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=212.0s
+  [train] update 2000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=290.5s
+  [train] update 2500/4000  loss=0.0111  wdl(X)=(30, 0, 2)  elapsed=357.3s
+  [train] update 3000/4000  loss=-0.0250  wdl(X)=(0, 0, 32)  elapsed=422.6s
+  [train] update 3500/4000  loss=-0.0374  wdl(X)=(0, 0, 32)  elapsed=490.1s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=561.7s
+[cirno-ba3-c4-H256-s126] DONE train=563.5s eval=2.6s total=566.1s cores~3.1 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=621.2s
+[cirno-ba3-c4-H256-s127] DONE train=622.7s eval=2.5s total=625.1s cores~3.2 Y_k3=0.0 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.0,
+ "Y_k4": 0.0,
+ "Delta": 0.0,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 939992153,
+   "O": 939992154
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+      [train] update 3500/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=535.8s
+  [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=611.8s
+[cirno-ba3-c4-H256-s128] DONE   [train] update 4000/4000  loss=-0.0000  wdl(X)=(0, 32, 0)  elapsed=604.4s
+[cirno-ba3-c4-H256-s129] DONE train=605.8s eval=2.3s total=608.2s cores~3.2 Y_k3=0.005 Y_k4=0.0 gate_pass=False
+{
+ "Y_k3": 0.005,
+ "Y_k4": 0.0,
+ "Delta": -0.005,
+ "gate_pass": false,
+ "wdl_k3": {
+  "wins": 0,
+  "draws": 1,
+  "losses": 199,
+  "Y": 0.005,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 99,
+    "Y": 0.01
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 612070942,
+   "O": 612070943
+  },
+  "n_per_seat": 100
+ },
+ "wdl_k4": {
+  "wins": 0,
+  "draws": 0,
+  "losses": 200,
+  "Y": 0.0,
+  "seat_wdl": {
+   "X": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   },
+   "O": {
+    "wins": 0,
+    "draws": 0,
+    "losses": 100,
+    "Y": 0.0
+   }
+  },
+  "tau": 1.0,
+  "seeds": {
+   "X": 612070942,
+   "O": 612070943
+  },
+  "n_per_seat": 100
+ },
+ "eval_seeds": {
+  "X": 612070942,
+  "O": 612070943
+ }
+}
+BATTERY_EXIT_0
