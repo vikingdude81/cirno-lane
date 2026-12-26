@@ -40,6 +40,7 @@ def main() -> None:
                     help="comma-separated inference depths evaluated from the "
                          "same checkpoint (frozen estimand: 3,4)")
     ap.add_argument("--outdir", default=str(C.BA1_DIR / "runs"))
+    ap.add_argument("--arm", default="ba1", help="arm id prefix for fleet ids (cosmetic; e.g. ba3)")
     ap.add_argument("--confirmatory", action="store_true",
                     help="explicit flag to allow confirmatory seeds 100-129 "
                          "(NOT used for dev/smoke)")
@@ -54,7 +55,7 @@ def main() -> None:
     if args.device == "cpu":
         torch.set_num_threads(args.threads)
 
-    fleet = f"cirno-ba1-{args.game}-H{args.H}-s{args.seed}"
+    fleet = f"cirno-{args.arm}-{args.game}-H{args.H}-s{args.seed}"
     outdir = Path(args.outdir) / fleet
     outdir.mkdir(parents=True, exist_ok=True)
     k_list = [int(x) for x in args.k_eval.split(",")]
