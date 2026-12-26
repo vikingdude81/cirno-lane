@@ -48,3 +48,19 @@ the arm could not reach a measurable regime at the frozen budget.
 `runs/confirm_ba3/cirno-ba3-*/results.json` (160), `runner.log`, `jobs_ba3.txt`; adjudication
 `C:\Users\akbon\AppData\Local\hermes\cache\scratch\ba3_adjudication.json` (reproducible with
 `ba3_adjudicate.py` against these result files; solver SHA-256s recorded in every results.json).
+
+---
+
+## ERRATUM / CLARIFICATION (2026-12-26; reporting only, verdict unchanged)
+
+Denominator clarification requested by external review: two different gate constructs appear in this lane.
+
+- REGISTERED statistic gate (AMEND-4, seed level): a (game, seed) qualifies if its MEAN Y(k=4) across the
+  four capacities >= 0.25 (ttt) / 0.375 (c4). Result: ttt 3/20, c4 8/20; adjudication floor 16/20 -> NO EVIDENCE.
+  These are the registered figures.
+- Run-level AMEND-2 competence field (per (game, H, seed) run, Y(k=3) >= threshold): 52/160 pass overall
+  (ttt 14/80, c4 38/80). Descriptive only; B-A3 adjudication never used this field.
+
+Section "Reading" item 1 said "3/40 ttt and 8/40 c4 seed-capacity cells" - the precise statement is
+3/20 and 8/20 SEEDS under the registered seed-level rule (each seed contributing 4 capacity cells).
+Item 3's "24 measurable Deltas" belongs to B-A1 and is itself corrected to 20 by the RESULTS_BA1.md erratum.

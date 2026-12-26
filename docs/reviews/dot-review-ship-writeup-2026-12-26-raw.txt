@@ -1,0 +1,299 @@
+ scientific record, but its interpretive language is not yet consistently archival. The Methods and Reproduction sections are substantially stronger than the Abstract and Interpretation.
+
+The principal problem is that the document alternates between reporting a preregistered investigation and delivering a rebuttal to an individual. That distinction matters for a permanent DOI record associated with your broader research program.
+
+The following passages fail or fall short of the archival standard. These are my recommended minimal replacements.
+
+Original	Replacement
+“Result: neither mechanism reproduced.”	“Neither arm established the corresponding hypothesized effect under the preregistered adjudication criteria.”
+“The deeper finding is methodological”	“The principal finding concerns the adequacy of the training protocol for mechanism evaluation.”
+“naive self-play REINFORCE rarely produces policies even viable against an exact solver”	“Under the specified training budget, most self-play REINFORCE runs failed the preregistered competence criterion against an exact solver.”
+“so the claimed effects are not even measurable without the claimant's undisclosed 'special training schedule' and an unspecified opponent class.”	“Consequently, the available competent runs were insufficient for confirmatory adjudication. Differences in training schedule and opponent selection remain unresolved.”
+“Self-play win-rates against oneself (we observed 99.8%) can coexist with losing every game against a real opponent; a percentage without an opponent class is not a measurement.”	“A development checkpoint recorded a 99.8% self-play win rate while losing all evaluation games against the exact solver. Win rates are therefore difficult to interpret independently of the evaluation opponent and protocol.”
+“Method (frozen before any confirmatory seed was spent)”	“Method (preregistered before confirmatory execution)”
+“Motivated by a dev-seed pathology”	“The criterion was motivated by a failure observed during development.”
+“PASS-his-claim requires”	“The preregistered criterion for support of inverted scaling requires”
+“zero confirmatory seeds were spent under superseded specs.”	“No confirmatory runs were conducted under superseded specifications.”
+“Seeds 100-109 (B-A1) and 110-129 (B-A3) are consumed and logged”	“Confirmatory seeds 100–109 (B-A1) and 110–129 (B-A3) were executed and recorded.”
+“the mean TTT policy sits at or below the uniform-random floor”	“Mean tic-tac-toe performance was at or below the uniform-random reference level.”
+“No config shows the claimed depth gain.”	“No configuration satisfied the preregistered criterion for a depth-related improvement.”
+“No consistent 'smaller is better' signature at viable competence.”	“The available results did not establish a consistent inverse relationship between parameter count and performance among competent policies.”
+“trivially matched by lookup tables”	“attainable through exact lookup-based policies in these games”
+“below the competence wall, mechanism claims are unmeasurable — the wall is the result.”	“Failure to attain the preregistered competence threshold limited confirmatory evaluation of the proposed mechanisms.”
+“not a rescue of these arms.”	“Such a redesign would constitute a separate confirmatory investigation.”
+
+The entire Interpretation section warrants replacement, as discussed below.
+
+I would also change the heading “Target claims (as published; verbatim sequence)” to “Target claims and operational interpretation.” The arrow-separated sequence is a compressed reconstruction containing quotations and paraphrases. Calling the entire sequence verbatim creates an unnecessary documentary vulnerability.
+
+The uppercase verdict labels are acceptable if they are the exact registered outcome categories. Otherwise, use conventional sentence case.
+
+2. Claim scope
+
+There is one substantial inferential overreach, several smaller overclaims, two numerical reporting issues, and one important positive finding that deserves greater prominence.
+
+This assessment concerns the supplied document and its internal evidentiary support. I have not independently audited the repository, raw outputs, amendment chronology, or source disclosure.
+
+2.1. The principal overclaim — failure of adjudication versus failure of mechanism
+
+The document's central problem is the conflict between the abstract and its own registered outcomes.
+
+Arm	Reported evidence	Defensible conclusion
+B-A1	24/80 runs passed competence	Inconclusive under the frozen rule
+B-A3	3/20 and 8/20 qualifying seeds against a 16/20 requirement	Insufficient qualifying seeds for confirmatory support
+B-A2	Exact reference policies achieve high win rates against random opponents	Demonstrates opponent dependence in these games
+
+The document currently advances from insufficient qualifying observations to a generalized negative conclusion about the mechanisms.
+
+That inference is unsupported.
+
+A competence gate exists precisely to prevent poorly trained policies from being interpreted as meaningful evidence concerning the mechanism being tested. Once invoked, its consequences must govern the interpretation throughout the document.
+
+The preregistration discipline is one of the strongest features of this investigation. The abstract currently undermines that discipline.
+
+2.2. Undisclosed conditions are treated as necessary conditions
+
+“The public numbers are compatible with the claimant's protocol only through degrees of freedom he has not disclosed (the training schedule, the opponent class behind '90%', and the unnamed game).”
+
+This is the most objectionable sentence in the document.
+
+You have established that important replication conditions remain unspecified. You have not established that those conditions are necessary or sufficient to obtain the reported results.
+
+Other explanations remain possible, including architectural differences, optimization choices, evaluation procedures, game-specific properties and implementation differences.
+
+Replace with:
+
+The available public description does not specify sufficient details of the game, training schedule, opponent population, or evaluation procedure to permit a direct replication or quantitative comparison.
+
+2.3. The descriptive evidence contradicts the universal negative
+
+“Every quantity we could fix and disclose failed to reproduce the claimed direction.”
+
+Your own results contain a negative mean slope of −5.9 percentage points per parameter doubling in 4×4 Connect-4. That is directionally consistent with inverted scaling, although statistically unresolved.
+
+You also report at least one clearly positive depth effect.
+
+Replace with:
+
+Neither confirmatory arm met its preregistered support criterion. Descriptive estimates varied across games and seeds, including estimates in the hypothesized direction.
+
+Acknowledging those estimates strengthens the credibility of the negative reporting.
+
+2.4. Competence is an adjudication requirement, not a demonstrated law
+
+“‘Inference depth’ and ‘representational capacity’ trade off only where policies are viable”
+
+The investigation does not establish a necessary condition governing depth-capacity substitution generally. It establishes that your chosen adjudication procedure requires competent policies.
+
+Replace with:
+
+Under the preregistered protocol, evaluation of depth-related performance and parameter scaling required a minimum level of baseline policy competence.
+
+There is a further distinction worth preserving. Performance differences remain numerically measurable below the gate. Their eligibility for confirmatory interpretation is what has been restricted.
+
+2.5. B-A1 does not directly establish depth-capacity substitution
+
+Your stated endpoint is
+
+Δ
+=
+𝑌
+(
+𝑘
+=
+4
+)
+−
+𝑌
+(
+𝑘
+=
+3
+)
+Δ=Y(k=4)−Y(k=3)
+
+at matched training and fixed checkpoint parameters.
+
+This directly evaluates an inference-depth increment. Establishing substitution between depth and representational capacity would ordinarily require evidence that increased depth compensates for reduced capacity.
+
+The supplied document does not report that comparison.
+
+Replace:
+
+“B-A1 (depth substitution)”
+
+With:
+
+“B-A1 (inference-depth increment)”
+
+And replace:
+
+“to test whether these two mechanisms (depth-capacity substitution; inverted scaling) reproduce in tractable instances.”
+
+With:
+
+“to evaluate two operationalized hypotheses concerning increased inference depth and inverted parameter scaling in tractable games.”
+
+The existing title can remain. It identifies the two variables investigated without asserting that substitution was demonstrated.
+
+2.6. Two numerical reporting issues must be reconciled
+A. B-A1 outcome counts
+
+“Among the 24 measurable runs, Delta(k=4 - k=3) is mostly non-positive: 13 negative, ~5 ~zero, 1 clearly positive.”
+
+The reported categories account for approximately 19 of 24 runs.
+
+Five runs remain unexplained. Furthermore, “clearly positive” and “approximately zero” have no stated classification thresholds.
+
+Replace with:
+
+Among the 24 qualifying runs, 13 exhibited negative depth differences. The complete distribution of depth differences is reported in RESULTS_BA1.md.
+
+Alternatively, supply all 24 classifications with their numerical thresholds. Do not retain the incomplete breakdown.
+
+B. B-A3 run-level versus seed-level denominators
+
+“132/160 runs failed a preregistered competence gate”
+
+Compared with:
+
+“gate-in seeds 3/20 (TTT) and 8/20 (4x4)”
+
+These figures may be entirely consistent, but the mapping is undocumented. Readers need to understand how 28 qualifying individual runs translate into 11 qualifying game-seed combinations across four widths.
+
+If qualification requires every width within a seed to pass, the numbers would be incompatible because 11 qualifying combinations would require at least 44 qualifying runs.
+
+Insert the actual registered aggregation rule immediately after the competence-gate definition. Reconcile the counts against the recorded outputs before deposit.
+
+This is a reporting requirement, with no need to rerun the investigation.
+
+2.7. The self-play statistic requires an operational definition
+
+“a policy winning 99.8% of self-play games”
+
+This is scientifically interesting but potentially misleading without clarification.
+
+If identical policies play both seats, an aggregate 99.8% individual-player win rate is impossible under conventional symmetric accounting. A 99.8% decisive-game rate, a first-seat win rate, or a current-policy win rate against historical checkpoints would each have different meanings.
+
+Replace with the actual logged metric:
+
+During development, the checkpoint recorded 99.8% [precisely defined self-play metric] across [number] games, while achieving a non-loss rate of 0% against the exact solver across [number] evaluation games.
+
+This correction is particularly important because the document criticizes insufficient specification of another party's win-rate denominator. Your own evaluation description should withstand the same standard.
+
+2.8. B-A2 supports a narrower and stronger methodological observation
+
+“illustrating that percentage-style claims without stated opponent class are trivially matched by lookup tables, and are not evidence of learned competence.”
+
+The first issue is generalization beyond your two games. The second is that a lookup table encoding an exact solution has substantial stored information. Zero learning and zero representational resources are different properties.
+
+Replace with:
+
+In these solved games, exact retrograde policies requiring no learned parameters achieved approximately 83–90% win rates against random opponents. These results illustrate that win percentages alone do not distinguish learned policies from policies based on precomputed solutions or establish comparative strength against other opponent classes.
+
+This preserves the valuable observation without implying equivalence to the third party's single-equation solver.
+
+Also qualify:
+
+“Exact solvers never lost in 1,004 games”
+
+as:
+
+“The exact reference solvers recorded zero losses across 1,004 evaluation games under the specified evaluation protocol.”
+
+2.9. Computational feasibility claims need a resource qualifier
+
+“5x5 is at the infeasibility boundary (>=172M states, ~77 GB).”
+
+Infeasibility depends on representation, algorithm, hardware and resource allocation.
+
+Replace with:
+
+For 5×5 Connect-4, the estimated state count and memory requirement (≥172 million states, approximately 77 GB) approached or exceeded the practical limits of the implementation and resource budget used in this investigation.
+
+Similarly, replace references to the claimant's “non-enumerable game” with “unnamed game described as impractical to enumerate exhaustively.” Computational intractability and mathematical non-enumerability are different claims.
+
+2.10. The underclaim worth restoring
+
+The most defensible positive contribution is the documented failure rate of the frozen training procedure against an independently computable competence threshold.
+
+Subject to reconciling the B-A3 denominator, you observed:
+
+Arm	Failed competence	Failure rate
+B-A1	56/80	70.0%
+B-A3	132/160	82.5%
+Combined, descriptive	188/240	78.3%
+
+These are meaningful descriptive results even though the mechanism adjudications were unsuccessful. The combined proportion should remain descriptive because the runs have different experimental structures and shared seeds within configurations.
+
+I would explicitly restore this contribution in the abstract.
+
+Under the frozen training protocol, 70.0% of B-A1 runs and 82.5% of B-A3 runs failed the preregistered competence criterion. These findings document a limitation of the specified self-play training procedure as a basis for evaluating inference-depth and parameter-scaling hypotheses in the two solved games.
+
+That is a legitimate result capable of standing independently of the external claims.
+
+2.11. Third-party identification and fairness
+
+The document contains no explicit personal name, direct insult, allegation of fraud, or accusation of misconduct. It nevertheless retains several potentially identifying elements.
+
+Element	Identification or reputational concern
+vikingdude81/cirno-lane	Potentially identifying if cirno corresponds to the individual's public identity
+PREREG_cirno_battery_2026-12-24.md	Same concern
+Exact disclosure date	Facilitates identification
+Distinctive verbatim quotations	Searchable and potentially identifying
+Exact sequence of parameter counts and percentages	Highly distinctive even without a name
+“PASS-his-claim”	Personalizes the adjudication unnecessarily
+“trivially matched”	Dismissive in context
+“real opponent”	Suggests the original evaluation was illegitimate without establishing that fact
+
+The distinction is important. The document is unnamed, but it is not reliably anonymized.
+
+If the intent is to maintain the same third-party de-identification standard as your earlier priority deposits, the repository and preregistration paths deserve particular attention. A neutral archival snapshot or neutrally named public-facing reference would reduce this exposure while preserving the original commit history and provenance.
+
+If source traceability takes precedence, retaining the public reference can be defensible, provided the source is represented accurately and the evaluative language is neutral. Do not describe the record as anonymous in that case.
+
+One sentence should unquestionably survive in substance:
+
+“Note the 90% figure belongs to the trained 4K model, not the zero-parameter equation.”
+
+That correction is evidence of methodological fairness.
+
+I would formalize it as:
+
+The reported 90% win rate pertains to the trained 4K-parameter model. The separately described zero-parameter equation was assigned a reported win rate of 60–75%.
+
+2.12. Recommended replacement for the entire Interpretation section
+
+Replacing the three existing paragraphs is cleaner and safer than individually qualifying their assertions.
+
+4. Interpretation
+
+The available public description does not specify sufficient details of the game, training schedule, opponent population, or evaluation protocol to permit direct replication. The present investigation therefore evaluates operationalized hypotheses in two independently solved games.
+
+Neither confirmatory arm established the hypothesized effect under its preregistered adjudication criteria. The principal limitation was the low proportion of runs attaining the prespecified competence threshold. Descriptive estimates varied across games and seeds, including estimates in the hypothesized direction.
+
+The reference-solver results illustrate the dependence of observed win rates on opponent selection and evaluation conditions. High win rates against random opponents were attainable through precomputed exact policies in both games.
+
+These findings are restricted to the evaluated games, architecture, training procedure, and computational budget. They do not establish whether the mechanisms reported in the original disclosure operate in the unnamed game or under its original training and evaluation conditions.
+
+This version retains the scientific consequences of the investigation while removing the unsupported inference about the external mechanism.
+
+3. Decision
+
+The design of the record is sound enough to justify archival preservation. The document contains a meaningful methodological result, appropriately distinguishes the two externally reported performance figures, preserves negative outcomes, and acknowledges registered adjudication failure.
+
+I would require six edits before deposit.
+
+Correct the abstract so that insufficient adjudication is distinguished from mechanism failure.
+Replace Section 4 with the bounded interpretation above.
+Reconcile the B-A1 and B-A3 counts and specify the seed-level competence aggregation rule.
+Define the 99.8% self-play statistic and its denominator precisely.
+Remove personalized and rhetorical language, especially “PASS-his-claim,” “real opponent,” “trivially,” and “the wall is the result.”
+Resolve the identification standard for the repository paths and distinctive source quotations.
+
+No new experimental execution is necessary to address these issues, assuming the recorded outputs support the numerical corrections.
+
+The strongest archival framing is a completed, preregistered investigation documenting the limitations of a specified self-play training protocol for evaluating two proposed mechanisms. Its scientific value survives even if the third party's original claims are eventually demonstrated to be entirely correct.
+
+FINAL DECISION — APPROVE WITH EDITS.
+

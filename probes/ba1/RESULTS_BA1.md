@@ -51,3 +51,21 @@ adjudication evidence (AMEND-2 A2'''). All 8 configs retained <8 gate-in seeds.
 ## Files
 `runs/confirm/cirno-ba1-*/results.json` (80; includes gate_pass, eval seeds, solver SHA-256s), `runner.log`,
 `jobs.txt`, harness `ba1_core.py`/`ba1_run.py`/`ba1_selftests.py` (+ `HARNESS_REPORT.md` section 7).
+
+---
+
+## ERRATUM (2026-12-26, post-publication reporting correction; no re-analysis of verdict)
+
+Two aggregate statements in section "What the battery actually measured" were inconsistent with the frozen
+per-config table above and with the raw results.json files (recomputed 2026-12-26, all 80 files):
+
+- "56/80 runs failed the competence gate" -> correct figure: **60/80 failed, 20 gate-in** (ttt 4/40, c4 16/40).
+  The per-config table (1+1+1+1 ttt, 5+4+4+3 c4) was correct and is what the adjudicator used.
+- "Where depth was measurable (24 gate-in runs) ... 13 negative, 5 zero-to-tiny-positive, 1 clearly positive"
+  -> correct breakdown of the 20 gate-in runs' Delta(k=4) - Delta(k=3): **10 negative, 4 exactly zero,
+  6 positive** (largest positive +0.110 at c4 H32; largest negative -0.390 at c4 H256).
+
+The VERDICT is unchanged: every config retained <8 gate-in seeds, so no CI was earned and the frozen rule
+yields INCONCLUSIVE. Under any of the three published countings, no config approaches the SUPPORTED bar and
+the majority of measurable depth differences remain non-positive. This erratum is a reporting correction only;
+no seeds, gates, or adjudication rules were altered.
