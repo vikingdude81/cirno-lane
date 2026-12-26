@@ -94,3 +94,13 @@ Seeds 100-109 remain unspent at commit of this amendment.
 ## AMEND-3 (2026-12-25, pre-execution; appended per freeze rule — lane switch by measurement)
 
 Measured at full frozen budget, like-for-like (ttt H64 seed 9003): CPU 74.9 s vs 5070 Ti GPU 281.6 s per run (3.76x; ~6x at H32). Tiny nets (H<=256, batch 32) are kernel-launch-bound; the GPU loses. GPU lane IS verified bit-stable (self-tests T1-T4 ALL PASS on 5070 Ti) but the confirmatory battery is fixed on the CPU lane (E:\lpf_pipeline venv, torch 2.14.0+cpu, --device cpu --threads 8, 4 concurrent workers) for wall-time AND because training RNG streams diverge across lanes (same seed, different trajectory — observed: ttt s9003 CPU Y_k3=0.225 vs GPU 0.095), so exactly one lane is meaningful for paired inference. GPU lane reserved for future cross-lane replication, recorded as lane-confounded. Battery = 80 runs (2 games x H {32,64,128,256} x seeds 100-109), ids cirno-ba1-<game>-H<h>-s<seed>. Zero confirmatory seeds spent at commit of this amendment.
+
+---
+
+## AMEND-4 (2026-12-25, pre-execution; appended per freeze rule) — B-A3 operational freeze
+
+Confirmatory claim restricted to (a) inverted scaling per AMEND-1 A4. Harness = B-A1 harness unmodified (AMEND-2 protocol; ba1_run.py --k-eval 3,4), capacity swept via tied-loop-head width H in {32,64,128,256} (head parameter counts P computed externally from architecture: ttt 2688/7424/23040/78848; c4 2816/7808/24320/79872 — spans ~2.7K-80K, matching the original 4K->128K intent in order of magnitude). Games {ttt,c4}; seeds 110-129 (20, reserved namespace; unspent at commit of this amendment); ids cirno-ba3-<game>-H<h>-s<seed>; 160 runs; CPU lane per AMEND-3 (E:\lpf_pipeline venv, --device cpu --threads 8, 4 workers).
+
+Seed-level statistic (primary): for each (game, seed): beta = OLS slope of Y(k=4) on log2 P over the 4 capacities, pp per parameter doubling (equal-weight configs). Seed competence gate: mean Y(k=4) over the 4 capacities >= frozen gate threshold (ttt 0.25 / c4 0.375); gated-out seeds are reported and excluded (reported count per game). If <16/20 seeds gate-in for a game, that game contributes no adjudication evidence.
+
+Adjudication per game (frozen): PASS-his-claim (inverted scaling SUPPORTED) iff (i) mean gate-in beta has 99% CI upper bound < 0 (Bonferroni per A4; t critical n=20 -> 2.861, smaller n accordingly) AND (ii) >=15/20 gate-in seed betas negative (zero counts non-negative). NULL otherwise (slope >= 0 or stability fails). NO EVIDENCE if gate-in <16. Games adjudicated separately; no cross-game pooling. Individual-config slopes descriptive only. Post-verdict amendments to grid, gate, or thresholds are prohibited; follow-ups require new prereg.
